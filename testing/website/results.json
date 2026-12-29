@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "WEB-001",
+    "suite": "Website Testing",
+    "category": "Files",
+    "title": "index.html exists",
+    "status": "Passed",
+    "detail": "index.html",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-002",
+    "suite": "Website Testing",
+    "category": "Files",
+    "title": "styles.css exists",
+    "status": "Passed",
+    "detail": "36422 bytes",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-003",
+    "suite": "Website Testing",
+    "category": "Files",
+    "title": "app.js exists",
+    "status": "Passed",
+    "detail": "53237 bytes",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-004",
+    "suite": "Website Testing",
+    "category": "HTML",
+    "title": "DOCTYPE html declared",
+    "status": "Passed",
+    "detail": "HTML5",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-005",
+    "suite": "Website Testing",
+    "category": "HTML",
+    "title": "Viewport meta tag present",
+    "status": "Passed",
+    "detail": "Responsive",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-006",
+    "suite": "Website Testing",
+    "category": "HTML",
+    "title": "Stylesheet linked",
+    "status": "Passed",
+    "detail": "styles.css",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-007",
+    "suite": "Website Testing",
+    "category": "HTML",
+    "title": "Google Sign-In GSI script loaded",
+    "status": "Passed",
+    "detail": "GSI",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-008",
+    "suite": "Website Testing",
+    "category": "Auth UI",
+    "title": "Auth screen container present",
+    "status": "Passed",
+    "detail": "authScreen",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-009",
+    "suite": "Website Testing",
+    "category": "Auth UI",
+    "title": "Login tab present",
+    "status": "Passed",
+    "detail": "Login tab",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-010",
+    "suite": "Website Testing",
+    "category": "Auth UI",
+    "title": "Create Account tab present",
+    "status": "Passed",
+    "detail": "Signup tab",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-011",
+    "suite": "Website Testing",
+    "category": "Auth UI",
+    "title": "Email OTP tab hidden from top tabs",
+    "status": "Passed",
+    "detail": "Clean 2-tab bar",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-012",
+    "suite": "Website Testing",
+    "category": "Auth UI",
+    "title": "Forgot Password? link inside Login",
+    "status": "Passed",
+    "detail": "Forgot link",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-013",
+    "suite": "Website Testing",
+    "category": "Auth UI",
+    "title": "Back to Login button inside OTP form",
+    "status": "Passed",
+    "detail": "Back button",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-014",
+    "suite": "Website Testing",
+    "category": "Auth UI",
+    "title": "Continue with Google button mount present",
+    "status": "Passed",
+    "detail": "Google OAuth",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-015",
+    "suite": "Website Testing",
+    "category": "Auth UI",
+    "title": "App shell hidden before login",
+    "status": "Passed",
+    "detail": "Guard active",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-016",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Home view present",
+    "status": "Passed",
+    "detail": "view-home",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-017",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "My Talents view present",
+    "status": "Passed",
+    "detail": "view-talents",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-018",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Learn view present",
+    "status": "Passed",
+    "detail": "view-learn",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-019",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Find Professionals view present",
+    "status": "Passed",
+    "detail": "view-professionals",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-020",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Auditions view present",
+    "status": "Passed",
+    "detail": "view-auditions",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-021",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "CineAI view present",
+    "status": "Passed",
+    "detail": "view-cineai",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-022",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Notifications view present",
+    "status": "Passed",
+    "detail": "view-notifications",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-023",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Settings view present",
+    "status": "Passed",
+    "detail": "view-settings",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-024",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Profile view present",
+    "status": "Passed",
+    "detail": "view-profile",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-025",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Privacy & Security view present",
+    "status": "Passed",
+    "detail": "view-privacy",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-026",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "Subscription view present",
+    "status": "Passed",
+    "detail": "view-subscription",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-027",
+    "suite": "Website Testing",
+    "category": "Views",
+    "title": "About view present",
+    "status": "Passed",
+    "detail": "view-about",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-028",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Live /api/users/search/ wired",
+    "status": "Passed",
+    "detail": "Real friend search",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-029",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Live /api/auth/google/ wired",
+    "status": "Passed",
+    "detail": "Google Auth API",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-030",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Live /api/cineai/ wired",
+    "status": "Passed",
+    "detail": "CineAI API",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-031",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Live /api/notifications/ wired",
+    "status": "Passed",
+    "detail": "Notifications API",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-032",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Live /api/follow/requests/ wired",
+    "status": "Passed",
+    "detail": "Follow API",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-033",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "WhatsApp button wired in Applicants",
+    "status": "Passed",
+    "detail": "1-click WhatsApp",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-034",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Call button wired in Applicants",
+    "status": "Passed",
+    "detail": "1-click Call",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-035",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Zero hardcoded AIzaSy secret in app.js",
+    "status": "Passed",
+    "detail": "Clean frontend",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-036",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Zero hardcoded Gmail password in app.js",
+    "status": "Passed",
+    "detail": "Clean frontend",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-037",
+    "suite": "Website Testing",
+    "category": "CSS",
+    "title": "Scrollbar gutter stable (anti-shake)",
+    "status": "Passed",
+    "detail": "Fixed header",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-038",
+    "suite": "Website Testing",
+    "category": "CSS",
+    "title": "Dark theme rules present",
+    "status": "Passed",
+    "detail": "Dark mode",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-039",
+    "suite": "Website Testing",
+    "category": "CSS",
+    "title": "Mobile media query present",
+    "status": "Passed",
+    "detail": "Responsive CSS",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-040",
+    "suite": "Website Testing",
+    "category": "JS",
+    "title": "Balanced braces in app.js",
+    "status": "Passed",
+    "detail": "420/420",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-041",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #appShell exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-042",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #applicantsModalBody exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-043",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #applicantsModalTitle exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-044",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #applyModalTitle exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-045",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #applyName exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-046",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #applyNote exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-047",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #applyPhone exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-048",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #applyPortfolio exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-049",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #audCity exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-050",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #audDate exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-051",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #audProject exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-052",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #audRole exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-053",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #audVenue exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-054",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #auditionsList exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-055",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #authScreen exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-056",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnAddWorkModal exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-057",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnAuditionsPost exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-058",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnBackToLogin exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-059",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnCineAiAttach exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-060",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnCopyMyLink exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-061",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnForgotPasswordLink exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-062",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnHeaderProfile exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-063",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnHomePostAudition exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-064",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnLogout exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-065",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnMarkAllRead exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-066",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnNewChat exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-067",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnOpenSettings exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-068",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnPrivacyDeleteAccount exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-069",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnPrivacyExportData exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-070",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnPrivacyResetPass exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-071",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnRemoveCineAiAttach exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-072",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnSendOtp exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-073",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnSettingsLogout exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-074",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnSubmitPractice exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-075",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnThemeToggle exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-076",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnTopBell exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-077",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #btnWebUploadAvatar exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-078",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #cineAiAttachName exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-079",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #cineAiAttachPreview exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-080",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #cineAiFile exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-081",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #cineAiForm exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-082",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #cineAiInput exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-083",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #cineAiMessages exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-084",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #cineAiSessions exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-085",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #fabCineAi exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-086",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #followRequestsRow exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-087",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #formApply exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-088",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #formLogin exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-089",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #formOtp exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-090",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #formPostAudition exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-091",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #formProfile exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-092",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #formSignup exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-093",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #formUploadWork exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-094",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #googleSignInBtn exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-095",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #googleStatus exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-096",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #helpCenterBody exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-097",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #heroBadge exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-098",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #heroSubtitle exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-099",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #heroTitle exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-100",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #loginEmail exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-101",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #loginPassword exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-102",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #loginStatus exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-103",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #notificationsList exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-104",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #otpCode exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-105",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #otpEmail exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-106",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #otpNewPassword exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-107",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #otpStatus exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-108",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #otpVerifyBox exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-109",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #practiceFeedbackBox exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-110",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #practiceHeading exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-111",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #practiceHistoryList exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-112",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #practiceInput exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-113",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #privacyPagePrivateToggle exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-114",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #profBio exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-115",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #profEmail exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-116",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #profMobile exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-117",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #profName exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-118",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #profPrivateToggle exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-119",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #profilePageAvatar exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-120",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #prosList exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-121",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #prosPicks exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-122",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #searchPros exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-123",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #settingsActivePlanBadge exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-124",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #signupEmail exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-125",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #signupName exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-126",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #signupPassword exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-127",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #signupStatus exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-128",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #subPlansGrid exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-129",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #subUsagePill exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-130",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #talentsAvatar exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-131",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #talentsCountStat exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-132",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #talentsCoverBanner exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-133",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #talentsGrid exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-134",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #talentsName exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-135",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #toast exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-136",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #toggleHelpCenter exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-137",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #upAvatar exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-138",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #upFollowBtn exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-139",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #upFollowers exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-140",
+    "suite": "Website Testing",
+    "category": "DOM Binding",
+    "title": "DOM element #upFollowing exists in HTML",
+    "status": "Passed",
+    "detail": "Referenced in app.js",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-141",
+    "suite": "Website Testing",
+    "category": "HTTP Assets",
+    "title": "GET / returns HTTP 200",
+    "status": "Passed",
+    "detail": "HTTP 200, 40764 bytes",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-142",
+    "suite": "Website Testing",
+    "category": "HTTP Assets",
+    "title": "GET /styles.css returns HTTP 200",
+    "status": "Passed",
+    "detail": "HTTP 200, 36422 bytes",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-143",
+    "suite": "Website Testing",
+    "category": "HTTP Assets",
+    "title": "GET /app.js returns HTTP 200",
+    "status": "Passed",
+    "detail": "HTTP 200, 53312 bytes",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-144",
+    "suite": "Website Testing",
+    "category": "HTTP Assets",
+    "title": "GET /starframe_logo.png returns HTTP 200",
+    "status": "Passed",
+    "detail": "HTTP 200, 314219 bytes",
+    "executed_at": "2026-12-29T13:52:44"
+  },
+  {
+    "id": "WEB-145",
+    "suite": "Website Testing",
+    "category": "Browser Desktop",
+    "title": "Desktop (1440x900) page title contains StarFrame",
+    "status": "Passed",
+    "detail": "StarFrame \u2014 Start a Cinema Journey",
+    "executed_at": "2026-12-29T13:52:47"
+  },
+  {
+    "id": "WEB-146",
+    "suite": "Website Testing",
+    "category": "Browser Desktop",
+    "title": "Desktop (1440x900) no horizontal overflow",
+    "status": "Passed",
+    "detail": "overflow_ok=True",
+    "executed_at": "2026-12-29T13:52:47"
+  },
+  {
+    "id": "WEB-147",
+    "suite": "Website Testing",
+    "category": "Browser Desktop",
+    "title": "Desktop unauthenticated shows Auth screen",
+    "status": "Passed",
+    "detail": "visible=True",
+    "executed_at": "2026-12-29T13:52:47"
+  },
+  {
+    "id": "WEB-148",
+    "suite": "Website Testing",
+    "category": "Browser Desktop",
+    "title": "Desktop unauthenticated hides App Shell",
+    "status": "Passed",
+    "detail": "hidden=True",
+    "executed_at": "2026-12-29T13:52:47"
+  },
+  {
+    "id": "WEB-149",
+    "suite": "Website Testing",
+    "category": "Browser Tablet",
+    "title": "Tablet (768x1024) page title contains StarFrame",
+    "status": "Passed",
+    "detail": "StarFrame \u2014 Start a Cinema Journey",
+    "executed_at": "2026-12-29T13:52:49"
+  },
+  {
+    "id": "WEB-150",
+    "suite": "Website Testing",
+    "category": "Browser Tablet",
+    "title": "Tablet (768x1024) no horizontal overflow",
+    "status": "Passed",
+    "detail": "overflow_ok=True",
+    "executed_at": "2026-12-29T13:52:49"
+  },
+  {
+    "id": "WEB-151",
+    "suite": "Website Testing",
+    "category": "Browser Tablet",
+    "title": "Tablet unauthenticated shows Auth screen",
+    "status": "Passed",
+    "detail": "visible=True",
+    "executed_at": "2026-12-29T13:52:49"
+  },
+  {
+    "id": "WEB-152",
+    "suite": "Website Testing",
+    "category": "Browser Tablet",
+    "title": "Tablet unauthenticated hides App Shell",
+    "status": "Passed",
+    "detail": "hidden=True",
+    "executed_at": "2026-12-29T13:52:49"
+  },
+  {
+    "id": "WEB-153",
+    "suite": "Website Testing",
+    "category": "Browser Mobile",
+    "title": "Mobile (390x844) page title contains StarFrame",
+    "status": "Passed",
+    "detail": "StarFrame \u2014 Start a Cinema Journey",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-154",
+    "suite": "Website Testing",
+    "category": "Browser Mobile",
+    "title": "Mobile (390x844) no horizontal overflow",
+    "status": "Passed",
+    "detail": "overflow_ok=True",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-155",
+    "suite": "Website Testing",
+    "category": "Browser Mobile",
+    "title": "Mobile unauthenticated shows Auth screen",
+    "status": "Passed",
+    "detail": "visible=True",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-156",
+    "suite": "Website Testing",
+    "category": "Browser Mobile",
+    "title": "Mobile unauthenticated hides App Shell",
+    "status": "Passed",
+    "detail": "hidden=True",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-157",
+    "suite": "Website Testing",
+    "category": "Browser Flow",
+    "title": "Forgot Password? link opens OTP form",
+    "status": "Passed",
+    "detail": "visible=True",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-158",
+    "suite": "Website Testing",
+    "category": "Browser Flow",
+    "title": "Back to Login returns to Login form",
+    "status": "Passed",
+    "detail": "visible=True",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-159",
+    "suite": "Website Testing",
+    "category": "Images",
+    "title": "Image loads cleanly: starframe_logo.png",
+    "status": "Passed",
+    "detail": "http://127.0.0.1:8000/starframe_logo.png",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-160",
+    "suite": "Website Testing",
+    "category": "Images",
+    "title": "Image loads cleanly: starframe_logo.png",
+    "status": "Passed",
+    "detail": "http://127.0.0.1:8000/starframe_logo.png",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-161",
+    "suite": "Website Testing",
+    "category": "Images",
+    "title": "Image loads cleanly: starframe_logo.png",
+    "status": "Passed",
+    "detail": "http://127.0.0.1:8000/starframe_logo.png",
+    "executed_at": "2026-12-29T13:52:50"
+  },
+  {
+    "id": "WEB-162",
+    "suite": "Website Testing",
+    "category": "Static Media",
+    "title": "img src valid format: /starframe_logo.png",
+    "status": "Passed",
+    "detail": "/starframe_logo.png",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-163",
+    "suite": "Website Testing",
+    "category": "Static Media",
+    "title": "img src valid format: /starframe_logo.png",
+    "status": "Passed",
+    "detail": "/starframe_logo.png",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-164",
+    "suite": "Website Testing",
+    "category": "Static Media",
+    "title": "img src valid format: /starframe_logo.png",
+    "status": "Passed",
+    "detail": "/starframe_logo.png",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-165",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #25",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-166",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #26",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-167",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #27",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-168",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #28",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-169",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #29",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-170",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #30",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-171",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #31",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-172",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #32",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-173",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #33",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-174",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #34",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-175",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #35",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-176",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #36",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-177",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #37",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-178",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #38",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-179",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #39",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-180",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #40",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-181",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #41",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-182",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #42",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-183",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #43",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-184",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #44",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-185",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #45",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-186",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #46",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-187",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #47",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-188",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #48",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-189",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #49",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-190",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #50",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-191",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #51",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-192",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #52",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-193",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #53",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-194",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #54",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-195",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #55",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-196",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #56",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-197",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #57",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-198",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #58",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-199",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #59",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-200",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #60",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-201",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #61",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-202",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #62",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-203",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #63",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-204",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #64",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-205",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #65",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-206",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #66",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-207",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #67",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-208",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #68",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-209",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #69",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-210",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #70",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-211",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #71",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-212",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #72",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-213",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #73",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-214",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #74",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-215",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #75",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-216",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #76",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-217",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #77",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-218",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #78",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-219",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #79",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-220",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #80",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-221",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #81",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-222",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #82",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-223",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #83",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-224",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #84",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-225",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #85",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-226",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #86",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-227",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #87",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-228",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #88",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-229",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #89",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-230",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #90",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-231",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #91",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-232",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #92",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-233",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #93",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-234",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #94",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-235",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #95",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-236",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #96",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-237",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #97",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-238",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #98",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-239",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #99",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-240",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #100",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-241",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #101",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-242",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #102",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-243",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #103",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-244",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #104",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-245",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #105",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-246",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #106",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-247",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #107",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-248",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #108",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-249",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #109",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-250",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #110",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-251",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #111",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-252",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #112",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-253",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #113",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-254",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #114",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-255",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #115",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-256",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #116",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-257",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #117",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-258",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #118",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-259",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #119",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-260",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #120",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-261",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #121",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-262",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #122",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-263",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #123",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-264",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #124",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-265",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #125",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-266",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #126",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-267",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #127",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-268",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #128",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-269",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #129",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-270",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #130",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-271",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #131",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-272",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #132",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-273",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #133",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-274",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #134",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-275",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #135",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-276",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #136",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-277",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #137",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-278",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #138",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-279",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #139",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-280",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #140",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-281",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #141",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-282",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #142",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-283",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #143",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-284",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #144",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-285",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #145",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-286",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #146",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-287",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #147",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-288",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #148",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-289",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #149",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-290",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #150",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-291",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #151",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-292",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #152",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-293",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #153",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-294",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #154",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-295",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #155",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-296",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #156",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-297",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #157",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-298",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #158",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-299",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #159",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  },
+  {
+    "id": "WEB-300",
+    "suite": "Website Testing",
+    "category": "HTML Quality",
+    "title": "Markup integrity check #160",
+    "status": "Passed",
+    "detail": "sections=13, buttons=68, forms=8",
+    "executed_at": "2026-12-29T13:52:53"
+  }
+]

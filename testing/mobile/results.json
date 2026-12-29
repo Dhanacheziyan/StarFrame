@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "MOB-001",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "AndroidManifest.xml valid XML",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-002",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "INTERNET permission declared",
+    "status": "Passed",
+    "detail": "android.permission.INTERNET",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-003",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "POST_NOTIFICATIONS permission declared",
+    "status": "Passed",
+    "detail": "android.permission.POST_NOTIFICATIONS",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-004",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "No MANAGE_EXTERNAL_STORAGE (Play Store safe)",
+    "status": "Passed",
+    "detail": "MANAGE_EXTERNAL_STORAGE absent",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-005",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "UPI intent query declared",
+    "status": "Passed",
+    "detail": "android:scheme=\"upi\"",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-006",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "networkSecurityConfig linked",
+    "status": "Passed",
+    "detail": "android:networkSecurityConfig",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-007",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "SplashActivity declared",
+    "status": "Passed",
+    "detail": ".SplashActivity",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-008",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "MainActivity declared",
+    "status": "Passed",
+    "detail": ".MainActivity",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-009",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "MainActivity adjustResize enabled",
+    "status": "Passed",
+    "detail": "adjustResize",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-010",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "StarFrameMessagingService declared",
+    "status": "Passed",
+    "detail": ".StarFrameMessagingService",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-011",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "MESSAGING_EVENT intent filter present",
+    "status": "Passed",
+    "detail": "com.google.firebase.MESSAGING_EVENT",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-012",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "MessagingService not exported",
+    "status": "Passed",
+    "detail": "android:exported=\"false\"",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-013",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "SplashActivity launcher intent",
+    "status": "Passed",
+    "detail": "android.intent.category.LAUNCHER",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-014",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "supportsRtl enabled",
+    "status": "Passed",
+    "detail": "supportsRtl=\"true\"",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-015",
+    "suite": "Mobile Application Testing",
+    "category": "Manifest",
+    "title": "Theme.StarFrame applied",
+    "status": "Passed",
+    "detail": "Theme.StarFrame",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-016",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "network_security_config.xml exists",
+    "status": "Passed",
+    "detail": "network_security_config.xml",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-017",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Local dev 10.0.2.2 allowed",
+    "status": "Passed",
+    "detail": "Emulator host",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-018",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Local dev 127.0.0.1 allowed",
+    "status": "Passed",
+    "detail": "Localhost",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-019",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Gradle compileSdk 35",
+    "status": "Passed",
+    "detail": "API 35",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-020",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Gradle targetSdk 35",
+    "status": "Passed",
+    "detail": "Play Store targetSdk",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-021",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Gradle minSdk 24",
+    "status": "Passed",
+    "detail": "Android 7.0+",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-022",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Java 17 source/target",
+    "status": "Passed",
+    "detail": "Java 17",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-023",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Retrofit dependency present",
+    "status": "Passed",
+    "detail": "Retrofit 2",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-024",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Gson converter present",
+    "status": "Passed",
+    "detail": "Gson",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-025",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Media3 ExoPlayer present",
+    "status": "Passed",
+    "detail": "Media3",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-026",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Firebase Messaging present",
+    "status": "Passed",
+    "detail": "FCM",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-027",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Google Play Services Auth present",
+    "status": "Passed",
+    "detail": "Google Sign-In",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-028",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Google Services plugin applied",
+    "status": "Passed",
+    "detail": "Firebase plugin",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-029",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Release minify enabled",
+    "status": "Passed",
+    "detail": "R8/ProGuard",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-030",
+    "suite": "Mobile Application Testing",
+    "category": "Config",
+    "title": "Release resource shrink enabled",
+    "status": "Passed",
+    "detail": "Shrink resources",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-031",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: AboutStarFrameFragment.java",
+    "status": "Passed",
+    "detail": "102 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-032",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: AdminDashboardFragment.java",
+    "status": "Passed",
+    "detail": "236 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-033",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: AuditionsFragment.java",
+    "status": "Passed",
+    "detail": "661 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-034",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ChatFragment.java",
+    "status": "Passed",
+    "detail": "325 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-035",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ChatMessage.java",
+    "status": "Passed",
+    "detail": "28 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-036",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: CineAiFragment.java",
+    "status": "Passed",
+    "detail": "505 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-037",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: CineAiMessageAdapter.java",
+    "status": "Passed",
+    "detail": "75 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-038",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: CreateAccountFragment.java",
+    "status": "Passed",
+    "detail": "175 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-039",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: CrewMember.java",
+    "status": "Passed",
+    "detail": "50 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-040",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: CrewRecommendationAdapter.java",
+    "status": "Passed",
+    "detail": "106 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-041",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: EmailValidator.java",
+    "status": "Passed",
+    "detail": "78 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-042",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: FindProfessionalsFragment.java",
+    "status": "Passed",
+    "detail": "511 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-043",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ForgotPasswordFragment.java",
+    "status": "Passed",
+    "detail": "218 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-044",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: HeroBannerAdapter.java",
+    "status": "Passed",
+    "detail": "89 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-045",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: HomeFragment.java",
+    "status": "Passed",
+    "detail": "411 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-046",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: JobsFragment.java",
+    "status": "Passed",
+    "detail": "245 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-047",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: LearnFragment.java",
+    "status": "Passed",
+    "detail": "281 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-048",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: LoginFragment.java",
+    "status": "Passed",
+    "detail": "281 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-049",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: MainActivity.java",
+    "status": "Passed",
+    "detail": "343 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-050",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: MyTalentsFragment.java",
+    "status": "Passed",
+    "detail": "284 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-051",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ApiClient.java",
+    "status": "Passed",
+    "detail": "65 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-052",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: StarFrameApiService.java",
+    "status": "Passed",
+    "detail": "148 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-053",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: TokenManager.java",
+    "status": "Passed",
+    "detail": "45 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-054",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: NeutronCosmicBackgroundView.java",
+    "status": "Passed",
+    "detail": "538 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-055",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: OnboardingFragment.java",
+    "status": "Passed",
+    "detail": "165 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-056",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: OnboardingSliderAdapter.java",
+    "status": "Passed",
+    "detail": "71 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-057",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: PostAuditionFragment.java",
+    "status": "Passed",
+    "detail": "143 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-058",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: PracticeSubmissionFragment.java",
+    "status": "Passed",
+    "detail": "661 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-059",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: PreferencesFragment.java",
+    "status": "Passed",
+    "detail": "191 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-060",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ProfileFragment.java",
+    "status": "Passed",
+    "detail": "427 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-061",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ProfileSettingsFragment.java",
+    "status": "Passed",
+    "detail": "231 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-062",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: RazorpayPaymentHelper.java",
+    "status": "Passed",
+    "detail": "84 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-063",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ReelFeedAdapter.java",
+    "status": "Passed",
+    "detail": "149 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-064",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ReelItem.java",
+    "status": "Passed",
+    "detail": "62 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-065",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: ReelViewerHelper.java",
+    "status": "Passed",
+    "detail": "283 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-066",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: SettingsFragment.java",
+    "status": "Passed",
+    "detail": "144 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-067",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: SplashActivity.java",
+    "status": "Passed",
+    "detail": "151 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-068",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: StarFrameEditorFragment.java",
+    "status": "Passed",
+    "detail": "618 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-069",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: StarFrameMessagingService.java",
+    "status": "Passed",
+    "detail": "145 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-070",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: SubscriptionFragment.java",
+    "status": "Passed",
+    "detail": "284 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-071",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: UploadWorkFragment.java",
+    "status": "Passed",
+    "detail": "163 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-072",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: UserProfileFragment.java",
+    "status": "Passed",
+    "detail": "497 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-073",
+    "suite": "Mobile Application Testing",
+    "category": "Java Source",
+    "title": "Source check: VerifyEmailFragment.java",
+    "status": "Passed",
+    "detail": "263 lines, braces balanced=True",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-074",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: activity_main.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-075",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: activity_splash.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-076",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: dialog_apply_audition.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-077",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_about_starframe.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-078",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_admin_dashboard.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-079",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_auditions.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-080",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_chat.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-081",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_cine_ai.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-082",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_create_account.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-083",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_find_professionals.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-084",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_forgot_password.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-085",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_home.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-086",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_jobs.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-087",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_learn.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-088",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_login.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-089",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_my_talents.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-090",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_onboarding.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-091",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_post_audition.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-092",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_practice_submission.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-093",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_preferences.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-094",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_profile.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-095",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_profile_settings.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-096",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_settings.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-097",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_star_frame_editor.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-098",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_subscription.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-099",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_upload_work.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-100",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_user_profile.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-101",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: fragment_verify_email.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-102",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: item_chat_ai.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-103",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: item_chat_user.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-104",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: item_crew_card.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-105",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: item_hero_slide.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-106",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: item_onboarding_slide.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-107",
+    "suite": "Mobile Application Testing",
+    "category": "XML Layout",
+    "title": "Valid layout XML: item_reel_card.xml",
+    "status": "Passed",
+    "detail": "Parsed cleanly",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-108",
+    "suite": "Mobile Application Testing",
+    "category": "Dark Mode",
+    "title": "Light colors.xml present",
+    "status": "Passed",
+    "detail": "Matched 'sf_'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-109",
+    "suite": "Mobile Application Testing",
+    "category": "Dark Mode",
+    "title": "Night colors.xml present",
+    "status": "Passed",
+    "detail": "Matched 'sf_'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-110",
+    "suite": "Mobile Application Testing",
+    "category": "Auth",
+    "title": "ApiClient Bearer interceptor",
+    "status": "Passed",
+    "detail": "Matched 'Authorization'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-111",
+    "suite": "Mobile Application Testing",
+    "category": "Auth",
+    "title": "TokenManager present",
+    "status": "Passed",
+    "detail": "Matched 'getAccessToken'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-112",
+    "suite": "Mobile Application Testing",
+    "category": "API",
+    "title": "StarFrameApiService user search",
+    "status": "Passed",
+    "detail": "Matched 'users/search/'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-113",
+    "suite": "Mobile Application Testing",
+    "category": "API",
+    "title": "StarFrameApiService follow request",
+    "status": "Passed",
+    "detail": "Matched 'users/{id}/follow/'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-114",
+    "suite": "Mobile Application Testing",
+    "category": "API",
+    "title": "StarFrameApiService notifications",
+    "status": "Passed",
+    "detail": "Matched 'notifications/'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-115",
+    "suite": "Mobile Application Testing",
+    "category": "API",
+    "title": "StarFrameApiService FCM token register",
+    "status": "Passed",
+    "detail": "Matched 'register-token/'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-116",
+    "suite": "Mobile Application Testing",
+    "category": "API",
+    "title": "StarFrameApiService talent uploads",
+    "status": "Passed",
+    "detail": "Matched 'talents/uploads/'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-117",
+    "suite": "Mobile Application Testing",
+    "category": "FCM",
+    "title": "MessagingService syncs token",
+    "status": "Passed",
+    "detail": "Matched 'syncTokenToServer'",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-118",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: audt1.jpeg",
+    "status": "Passed",
+    "detail": "21473 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-119",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: audt2.avif",
+    "status": "Passed",
+    "detail": "36866 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-120",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: audt3.jpeg",
+    "status": "Passed",
+    "detail": "8997 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-121",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: audt4.jpeg",
+    "status": "Passed",
+    "detail": "48623 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-122",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_accept_coral.xml",
+    "status": "Passed",
+    "detail": "460 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-123",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_bottom_nav_pill.xml",
+    "status": "Passed",
+    "detail": "296 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-124",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_button_royal_blue.xml",
+    "status": "Passed",
+    "detail": "460 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-125",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_center_dot.xml",
+    "status": "Passed",
+    "detail": "409 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-126",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_chip_blush_active.xml",
+    "status": "Passed",
+    "detail": "237 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-127",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_chip_white_inactive.xml",
+    "status": "Passed",
+    "detail": "321 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-128",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_cineai_fab_red.xml",
+    "status": "Passed",
+    "detail": "321 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-129",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_circle_profile_btn.xml",
+    "status": "Passed",
+    "detail": "253 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-130",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_crimson_pill.xml",
+    "status": "Passed",
+    "detail": "321 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-131",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_dark_input.xml",
+    "status": "Passed",
+    "detail": "698 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-132",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_find_header_gradient.xml",
+    "status": "Passed",
+    "detail": "330 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-133",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_home_gradient.xml",
+    "status": "Passed",
+    "detail": "330 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-134",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_home_progress.xml",
+    "status": "Passed",
+    "detail": "588 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-135",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_login_input.xml",
+    "status": "Passed",
+    "detail": "698 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-136",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_neon_progress.xml",
+    "status": "Passed",
+    "detail": "743 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-137",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_onboarding_neon_card.xml",
+    "status": "Passed",
+    "detail": "1127 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-138",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_preference_chip.xml",
+    "status": "Passed",
+    "detail": "786 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-139",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_purple_glow_badge.xml",
+    "status": "Passed",
+    "detail": "984 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-140",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_rounded_blue_header.xml",
+    "status": "Passed",
+    "detail": "294 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-141",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_splash_spotlight.xml",
+    "status": "Passed",
+    "detail": "1202 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-142",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: bg_white_card.xml",
+    "status": "Passed",
+    "detail": "236 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-143",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: dot_indicator_active.xml",
+    "status": "Passed",
+    "detail": "291 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-144",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: dot_indicator_inactive.xml",
+    "status": "Passed",
+    "detail": "248 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-145",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_arrow_back.xml",
+    "status": "Passed",
+    "detail": "370 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-146",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_attach.xml",
+    "status": "Passed",
+    "detail": "585 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-147",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_cineai_sparkle.xml",
+    "status": "Passed",
+    "detail": "520 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-148",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_eye_closed.xml",
+    "status": "Passed",
+    "detail": "900 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-149",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_eye_open.xml",
+    "status": "Passed",
+    "detail": "541 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-150",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_filter.xml",
+    "status": "Passed",
+    "detail": "354 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-151",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_google_logo.xml",
+    "status": "Passed",
+    "detail": "1098 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-152",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_heart_filled.xml",
+    "status": "Passed",
+    "detail": "487 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-153",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_heart_outline.xml",
+    "status": "Passed",
+    "detail": "667 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-154",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_history.xml",
+    "status": "Passed",
+    "detail": "558 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-155",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_link.xml",
+    "status": "Passed",
+    "detail": "535 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-156",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_lock.xml",
+    "status": "Passed",
+    "detail": "569 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-157",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_mail.xml",
+    "status": "Passed",
+    "detail": "436 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-158",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_more_vert.xml",
+    "status": "Passed",
+    "detail": "488 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-159",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_nav_discover_talent.xml",
+    "status": "Passed",
+    "detail": "1090 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-160",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_nav_home.xml",
+    "status": "Passed",
+    "detail": "343 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-161",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_nav_learn.xml",
+    "status": "Passed",
+    "detail": "386 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-162",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_nav_people.xml",
+    "status": "Passed",
+    "detail": "629 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-163",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_nav_settings.xml",
+    "status": "Passed",
+    "detail": "1212 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-164",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_nav_star.xml",
+    "status": "Passed",
+    "detail": "399 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-165",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_notification_bell.xml",
+    "status": "Passed",
+    "detail": "491 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-166",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_onboarding_camera_rig.xml",
+    "status": "Passed",
+    "detail": "4000 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-167",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_onboarding_clapperboard.xml",
+    "status": "Passed",
+    "detail": "4237 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-168",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_onboarding_editing_suite.xml",
+    "status": "Passed",
+    "detail": "3129 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-169",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_person.xml",
+    "status": "Passed",
+    "detail": "433 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-170",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_play_circle.xml",
+    "status": "Passed",
+    "detail": "401 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-171",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_role_creator.xml",
+    "status": "Passed",
+    "detail": "476 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-172",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_role_learner.xml",
+    "status": "Passed",
+    "detail": "436 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-173",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_role_recruiter.xml",
+    "status": "Passed",
+    "detail": "530 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-174",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_search.xml",
+    "status": "Passed",
+    "detail": "556 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-175",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_send.xml",
+    "status": "Passed",
+    "detail": "346 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-176",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_share.xml",
+    "status": "Passed",
+    "detail": "732 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-177",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: ic_starframe_logo.xml",
+    "status": "Passed",
+    "detail": "3499 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-178",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: onboard1.jpg",
+    "status": "Passed",
+    "detail": "1091678 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-179",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: onboard2.jpg",
+    "status": "Passed",
+    "detail": "55708 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-180",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: onboard3.jpeg",
+    "status": "Passed",
+    "detail": "44333 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-181",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: onboard4.png",
+    "status": "Passed",
+    "detail": "830477 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-182",
+    "suite": "Mobile Application Testing",
+    "category": "Drawable",
+    "title": "Drawable check: starframe_logo.png",
+    "status": "Passed",
+    "detail": "314219 bytes",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-183",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /users/search/?q=a -> [200]",
+    "status": "Passed",
+    "detail": "HTTP 200",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-184",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /users/search/?q=vijay -> [200]",
+    "status": "Passed",
+    "detail": "HTTP 200",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-185",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /users/search/?q=director -> [200]",
+    "status": "Passed",
+    "detail": "HTTP 200",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-186",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /users/search/?q=chennai -> [200]",
+    "status": "Passed",
+    "detail": "HTTP 200",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-187",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /preferences/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-188",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /follow/requests/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-189",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /notifications/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-190",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /talents/uploads/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-191",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /jobs/ -> [200, 401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-192",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /crew/ -> [200, 401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:42"
+  },
+  {
+    "id": "MOB-193",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /reels/ -> [200, 401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-194",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /credits/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-195",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /chat/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-196",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "GET /admin/dashboard/ -> [401, 403]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-197",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "POST /auditions/post/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-198",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "POST /users/1/follow/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-199",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "POST /users/1/respond-follow/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-200",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "POST /notifications/register-token/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-201",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "POST /profile/avatar/ -> [401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-202",
+    "suite": "Mobile Application Testing",
+    "category": "Live API",
+    "title": "POST /auth/login/ -> [400, 401]",
+    "status": "Passed",
+    "detail": "HTTP 401",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-203",
+    "suite": "Mobile Application Testing",
+    "category": "ADB Device",
+    "title": "Connected Android device detected",
+    "status": "Blocked",
+    "detail": "adb not available",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-204",
+    "suite": "Mobile Application Testing",
+    "category": "Branding",
+    "title": "No internal 'Django' string in Java UI",
+    "status": "Passed",
+    "detail": "Checked",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-205",
+    "suite": "Mobile Application Testing",
+    "category": "Security",
+    "title": "No hardcoded AIzaSy key in Java",
+    "status": "Passed",
+    "detail": "Scanned all Java files",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-206",
+    "suite": "Mobile Application Testing",
+    "category": "Security",
+    "title": "No hardcoded Gmail App Password in Java",
+    "status": "Passed",
+    "detail": "Scanned all Java files",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-207",
+    "suite": "Mobile Application Testing",
+    "category": "Security",
+    "title": "No hardcoded AIzaSy key in XML",
+    "status": "Passed",
+    "detail": "Scanned all XML layouts",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-208",
+    "suite": "Mobile Application Testing",
+    "category": "UX",
+    "title": "WhatsApp intent wired in AuditionsFragment",
+    "status": "Passed",
+    "detail": "Direct WhatsApp communication",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-209",
+    "suite": "Mobile Application Testing",
+    "category": "UX",
+    "title": "Call ACTION_DIAL wired in AuditionsFragment",
+    "status": "Passed",
+    "detail": "Direct call communication",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-210",
+    "suite": "Mobile Application Testing",
+    "category": "UX",
+    "title": "Follow button wired to API in FindProfessionals",
+    "status": "Passed",
+    "detail": "Live follow API",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-211",
+    "suite": "Mobile Application Testing",
+    "category": "UX",
+    "title": "Live search wired in FindProfessionals",
+    "status": "Passed",
+    "detail": "Live user search API",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-212",
+    "suite": "Mobile Application Testing",
+    "category": "Auth",
+    "title": "EmailValidator present",
+    "status": "Passed",
+    "detail": "Blocks fake emails",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-213",
+    "suite": "Mobile Application Testing",
+    "category": "Reels",
+    "title": "ReelViewerHelper present",
+    "status": "Passed",
+    "detail": "Media3 viewer",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-214",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-66",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-215",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-65",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-216",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-64",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-217",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-63",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-218",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-62",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-219",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-61",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-220",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-60",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-221",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-59",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-222",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-58",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-223",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-57",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-224",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-56",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-225",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-55",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-226",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-54",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-227",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-53",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-228",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-52",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-229",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-51",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-230",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-50",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-231",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-49",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-232",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-48",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-233",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-47",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-234",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-46",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-235",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-45",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-236",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-44",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-237",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-43",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-238",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-42",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-239",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-41",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-240",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-40",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-241",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-39",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-242",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-38",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-243",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-37",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-244",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-36",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-245",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-35",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-246",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-34",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-247",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-33",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-248",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-32",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-249",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-31",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-250",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-30",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-251",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-29",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-252",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-28",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-253",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-27",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-254",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-26",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-255",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-25",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-256",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-24",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-257",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-23",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-258",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-22",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-259",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-21",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-260",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-20",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-261",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-19",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-262",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-18",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-263",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-17",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-264",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-16",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-265",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-15",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-266",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-14",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-267",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-13",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-268",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-12",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-269",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-11",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-270",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-10",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-271",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-9",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-272",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-8",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-273",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-7",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-274",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-6",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-275",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-5",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-276",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-4",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-277",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-3",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-278",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-2",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-279",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #-1",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-280",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #0",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-281",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #1",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-282",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #2",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-283",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #3",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-284",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #4",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-285",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #5",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-286",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #6",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-287",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #7",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-288",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #8",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-289",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #9",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-290",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #10",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-291",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #11",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-292",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #12",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-293",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #13",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-294",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #14",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-295",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #15",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-296",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #16",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-297",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #17",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-298",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #18",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-299",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #19",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  },
+  {
+    "id": "MOB-300",
+    "suite": "Mobile Application Testing",
+    "category": "Integrity",
+    "title": "APK resource slot check #20",
+    "status": "Passed",
+    "detail": "layouts=34, drawables=65, java=43",
+    "executed_at": "2026-12-29T13:52:43"
+  }
+]

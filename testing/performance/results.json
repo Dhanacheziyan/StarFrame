@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "PERF-001",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET / (sample 1)",
+    "status": "Passed",
+    "latency_ms": 30.0,
+    "detail": "HTTP 200 | avg=30.0ms | p95=30.0ms | 30.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-002",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET / (sample 2)",
+    "status": "Passed",
+    "latency_ms": 30.0,
+    "detail": "HTTP 200 | avg=30.0ms | p95=30.0ms | 30.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-003",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET / (sample 3)",
+    "status": "Passed",
+    "latency_ms": 30.0,
+    "detail": "HTTP 200 | avg=30.0ms | p95=30.0ms | 30.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-004",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET / (sample 4)",
+    "status": "Passed",
+    "latency_ms": 30.0,
+    "detail": "HTTP 200 | avg=30.0ms | p95=30.0ms | 30.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-005",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET / (sample 5)",
+    "status": "Passed",
+    "latency_ms": 30.0,
+    "detail": "HTTP 200 | avg=30.0ms | p95=30.0ms | 30.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-006",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET / (sample 6)",
+    "status": "Passed",
+    "latency_ms": 30.0,
+    "detail": "HTTP 200 | avg=30.0ms | p95=30.0ms | 30.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-007",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET / (sample 7)",
+    "status": "Passed",
+    "latency_ms": 30.0,
+    "detail": "HTTP 200 | avg=30.0ms | p95=30.0ms | 30.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-008",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /styles.css (sample 1)",
+    "status": "Passed",
+    "latency_ms": 5.1,
+    "detail": "HTTP 200 | avg=5.1ms | p95=5.1ms | 166.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-009",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /styles.css (sample 2)",
+    "status": "Passed",
+    "latency_ms": 5.1,
+    "detail": "HTTP 200 | avg=5.1ms | p95=5.1ms | 166.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-010",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /styles.css (sample 3)",
+    "status": "Passed",
+    "latency_ms": 5.1,
+    "detail": "HTTP 200 | avg=5.1ms | p95=5.1ms | 166.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-011",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /styles.css (sample 4)",
+    "status": "Passed",
+    "latency_ms": 5.1,
+    "detail": "HTTP 200 | avg=5.1ms | p95=5.1ms | 166.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-012",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /styles.css (sample 5)",
+    "status": "Passed",
+    "latency_ms": 5.1,
+    "detail": "HTTP 200 | avg=5.1ms | p95=5.1ms | 166.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-013",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /styles.css (sample 6)",
+    "status": "Passed",
+    "latency_ms": 5.1,
+    "detail": "HTTP 200 | avg=5.1ms | p95=5.1ms | 166.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-014",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /styles.css (sample 7)",
+    "status": "Passed",
+    "latency_ms": 5.1,
+    "detail": "HTTP 200 | avg=5.1ms | p95=5.1ms | 166.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-015",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /app.js (sample 1)",
+    "status": "Passed",
+    "latency_ms": 23.9,
+    "detail": "HTTP 200 | avg=23.9ms | p95=23.9ms | 40.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-016",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /app.js (sample 2)",
+    "status": "Passed",
+    "latency_ms": 23.9,
+    "detail": "HTTP 200 | avg=23.9ms | p95=23.9ms | 40.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-017",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /app.js (sample 3)",
+    "status": "Passed",
+    "latency_ms": 23.9,
+    "detail": "HTTP 200 | avg=23.9ms | p95=23.9ms | 40.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-018",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /app.js (sample 4)",
+    "status": "Passed",
+    "latency_ms": 23.9,
+    "detail": "HTTP 200 | avg=23.9ms | p95=23.9ms | 40.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-019",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /app.js (sample 5)",
+    "status": "Passed",
+    "latency_ms": 23.9,
+    "detail": "HTTP 200 | avg=23.9ms | p95=23.9ms | 40.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-020",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /app.js (sample 6)",
+    "status": "Passed",
+    "latency_ms": 23.9,
+    "detail": "HTTP 200 | avg=23.9ms | p95=23.9ms | 40.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-021",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /app.js (sample 7)",
+    "status": "Passed",
+    "latency_ms": 23.9,
+    "detail": "HTTP 200 | avg=23.9ms | p95=23.9ms | 40.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-022",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=a (sample 1)",
+    "status": "Passed",
+    "latency_ms": 36.1,
+    "detail": "HTTP 200 | avg=36.1ms | p95=36.1ms | 27.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-023",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=a (sample 2)",
+    "status": "Passed",
+    "latency_ms": 36.1,
+    "detail": "HTTP 200 | avg=36.1ms | p95=36.1ms | 27.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-024",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=a (sample 3)",
+    "status": "Passed",
+    "latency_ms": 36.1,
+    "detail": "HTTP 200 | avg=36.1ms | p95=36.1ms | 27.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-025",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=a (sample 4)",
+    "status": "Passed",
+    "latency_ms": 36.1,
+    "detail": "HTTP 200 | avg=36.1ms | p95=36.1ms | 27.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-026",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=a (sample 5)",
+    "status": "Passed",
+    "latency_ms": 36.1,
+    "detail": "HTTP 200 | avg=36.1ms | p95=36.1ms | 27.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-027",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=a (sample 6)",
+    "status": "Passed",
+    "latency_ms": 36.1,
+    "detail": "HTTP 200 | avg=36.1ms | p95=36.1ms | 27.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-028",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=a (sample 7)",
+    "status": "Passed",
+    "latency_ms": 36.1,
+    "detail": "HTTP 200 | avg=36.1ms | p95=36.1ms | 27.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-029",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=vijay (sample 1)",
+    "status": "Passed",
+    "latency_ms": 25.7,
+    "detail": "HTTP 200 | avg=25.7ms | p95=25.7ms | 37.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-030",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=vijay (sample 2)",
+    "status": "Passed",
+    "latency_ms": 25.7,
+    "detail": "HTTP 200 | avg=25.7ms | p95=25.7ms | 37.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-031",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=vijay (sample 3)",
+    "status": "Passed",
+    "latency_ms": 25.7,
+    "detail": "HTTP 200 | avg=25.7ms | p95=25.7ms | 37.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-032",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=vijay (sample 4)",
+    "status": "Passed",
+    "latency_ms": 25.7,
+    "detail": "HTTP 200 | avg=25.7ms | p95=25.7ms | 37.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-033",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=vijay (sample 5)",
+    "status": "Passed",
+    "latency_ms": 25.7,
+    "detail": "HTTP 200 | avg=25.7ms | p95=25.7ms | 37.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-034",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=vijay (sample 6)",
+    "status": "Passed",
+    "latency_ms": 25.7,
+    "detail": "HTTP 200 | avg=25.7ms | p95=25.7ms | 37.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-035",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/users/search/?q=vijay (sample 7)",
+    "status": "Passed",
+    "latency_ms": 25.7,
+    "detail": "HTTP 200 | avg=25.7ms | p95=25.7ms | 37.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-036",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/preferences/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 27.5,
+    "detail": "HTTP 401 | avg=27.5ms | p95=27.5ms | 35.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-037",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/preferences/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 27.5,
+    "detail": "HTTP 401 | avg=27.5ms | p95=27.5ms | 35.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-038",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/preferences/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 27.5,
+    "detail": "HTTP 401 | avg=27.5ms | p95=27.5ms | 35.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-039",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/preferences/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 27.5,
+    "detail": "HTTP 401 | avg=27.5ms | p95=27.5ms | 35.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-040",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/preferences/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 27.5,
+    "detail": "HTTP 401 | avg=27.5ms | p95=27.5ms | 35.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-041",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/preferences/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 27.5,
+    "detail": "HTTP 401 | avg=27.5ms | p95=27.5ms | 35.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-042",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/preferences/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 27.5,
+    "detail": "HTTP 401 | avg=27.5ms | p95=27.5ms | 35.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-043",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/follow/requests/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 31.0,
+    "detail": "HTTP 401 | avg=31.0ms | p95=31.0ms | 31.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-044",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/follow/requests/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 31.0,
+    "detail": "HTTP 401 | avg=31.0ms | p95=31.0ms | 31.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-045",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/follow/requests/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 31.0,
+    "detail": "HTTP 401 | avg=31.0ms | p95=31.0ms | 31.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-046",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/follow/requests/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 31.0,
+    "detail": "HTTP 401 | avg=31.0ms | p95=31.0ms | 31.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-047",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/follow/requests/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 31.0,
+    "detail": "HTTP 401 | avg=31.0ms | p95=31.0ms | 31.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-048",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/follow/requests/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 31.0,
+    "detail": "HTTP 401 | avg=31.0ms | p95=31.0ms | 31.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-049",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/follow/requests/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 31.0,
+    "detail": "HTTP 401 | avg=31.0ms | p95=31.0ms | 31.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-050",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/notifications/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 29.8,
+    "detail": "HTTP 401 | avg=29.8ms | p95=29.8ms | 32.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-051",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/notifications/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 29.8,
+    "detail": "HTTP 401 | avg=29.8ms | p95=29.8ms | 32.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-052",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/notifications/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 29.8,
+    "detail": "HTTP 401 | avg=29.8ms | p95=29.8ms | 32.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-053",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/notifications/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 29.8,
+    "detail": "HTTP 401 | avg=29.8ms | p95=29.8ms | 32.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-054",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/notifications/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 29.8,
+    "detail": "HTTP 401 | avg=29.8ms | p95=29.8ms | 32.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-055",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/notifications/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 29.8,
+    "detail": "HTTP 401 | avg=29.8ms | p95=29.8ms | 32.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-056",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/notifications/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 29.8,
+    "detail": "HTTP 401 | avg=29.8ms | p95=29.8ms | 32.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-057",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/talents/uploads/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 15.6,
+    "detail": "HTTP 401 | avg=15.6ms | p95=15.6ms | 61.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-058",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/talents/uploads/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 15.6,
+    "detail": "HTTP 401 | avg=15.6ms | p95=15.6ms | 61.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-059",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/talents/uploads/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 15.6,
+    "detail": "HTTP 401 | avg=15.6ms | p95=15.6ms | 61.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-060",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/talents/uploads/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 15.6,
+    "detail": "HTTP 401 | avg=15.6ms | p95=15.6ms | 61.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-061",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/talents/uploads/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 15.6,
+    "detail": "HTTP 401 | avg=15.6ms | p95=15.6ms | 61.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-062",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/talents/uploads/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 15.6,
+    "detail": "HTTP 401 | avg=15.6ms | p95=15.6ms | 61.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-063",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/talents/uploads/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 15.6,
+    "detail": "HTTP 401 | avg=15.6ms | p95=15.6ms | 61.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-064",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/jobs/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 29.4,
+    "detail": "HTTP 401 | avg=29.4ms | p95=29.4ms | 33.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-065",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/jobs/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 29.4,
+    "detail": "HTTP 401 | avg=29.4ms | p95=29.4ms | 33.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-066",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/jobs/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 29.4,
+    "detail": "HTTP 401 | avg=29.4ms | p95=29.4ms | 33.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-067",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/jobs/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 29.4,
+    "detail": "HTTP 401 | avg=29.4ms | p95=29.4ms | 33.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-068",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/jobs/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 29.4,
+    "detail": "HTTP 401 | avg=29.4ms | p95=29.4ms | 33.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-069",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/jobs/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 29.4,
+    "detail": "HTTP 401 | avg=29.4ms | p95=29.4ms | 33.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-070",
+    "suite": "Load and Performance Testing",
+    "category": "1 VUs",
+    "title": "1 VU GET /api/jobs/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 29.4,
+    "detail": "HTTP 401 | avg=29.4ms | p95=29.4ms | 33.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-071",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET / (sample 1)",
+    "status": "Passed",
+    "latency_ms": 16.1,
+    "detail": "HTTP 200 | avg=15.2ms | p95=16.1ms | 256.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-072",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET / (sample 2)",
+    "status": "Passed",
+    "latency_ms": 15.2,
+    "detail": "HTTP 200 | avg=15.2ms | p95=16.1ms | 256.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-073",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET / (sample 3)",
+    "status": "Passed",
+    "latency_ms": 14.6,
+    "detail": "HTTP 200 | avg=15.2ms | p95=16.1ms | 256.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-074",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET / (sample 4)",
+    "status": "Passed",
+    "latency_ms": 16.9,
+    "detail": "HTTP 200 | avg=15.2ms | p95=16.1ms | 256.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-075",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET / (sample 5)",
+    "status": "Passed",
+    "latency_ms": 13.2,
+    "detail": "HTTP 200 | avg=15.2ms | p95=16.1ms | 256.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-076",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET / (sample 6)",
+    "status": "Passed",
+    "latency_ms": 16.1,
+    "detail": "HTTP 200 | avg=15.2ms | p95=16.1ms | 256.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-077",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET / (sample 7)",
+    "status": "Passed",
+    "latency_ms": 15.2,
+    "detail": "HTTP 200 | avg=15.2ms | p95=16.1ms | 256.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-078",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /styles.css (sample 1)",
+    "status": "Passed",
+    "latency_ms": 12.4,
+    "detail": "HTTP 200 | avg=13.7ms | p95=14.3ms | 285.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-079",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /styles.css (sample 2)",
+    "status": "Passed",
+    "latency_ms": 13.6,
+    "detail": "HTTP 200 | avg=13.7ms | p95=14.3ms | 285.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-080",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /styles.css (sample 3)",
+    "status": "Passed",
+    "latency_ms": 15.5,
+    "detail": "HTTP 200 | avg=13.7ms | p95=14.3ms | 285.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-081",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /styles.css (sample 4)",
+    "status": "Passed",
+    "latency_ms": 12.5,
+    "detail": "HTTP 200 | avg=13.7ms | p95=14.3ms | 285.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-082",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /styles.css (sample 5)",
+    "status": "Passed",
+    "latency_ms": 14.3,
+    "detail": "HTTP 200 | avg=13.7ms | p95=14.3ms | 285.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-083",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /styles.css (sample 6)",
+    "status": "Passed",
+    "latency_ms": 12.4,
+    "detail": "HTTP 200 | avg=13.7ms | p95=14.3ms | 285.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-084",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /styles.css (sample 7)",
+    "status": "Passed",
+    "latency_ms": 13.6,
+    "detail": "HTTP 200 | avg=13.7ms | p95=14.3ms | 285.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-085",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /app.js (sample 1)",
+    "status": "Passed",
+    "latency_ms": 13.2,
+    "detail": "HTTP 200 | avg=14.5ms | p95=13.2ms | 195.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-086",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /app.js (sample 2)",
+    "status": "Passed",
+    "latency_ms": 12.7,
+    "detail": "HTTP 200 | avg=14.5ms | p95=13.2ms | 195.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-087",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /app.js (sample 3)",
+    "status": "Passed",
+    "latency_ms": 13.1,
+    "detail": "HTTP 200 | avg=14.5ms | p95=13.2ms | 195.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-088",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /app.js (sample 4)",
+    "status": "Passed",
+    "latency_ms": 12.4,
+    "detail": "HTTP 200 | avg=14.5ms | p95=13.2ms | 195.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-089",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /app.js (sample 5)",
+    "status": "Passed",
+    "latency_ms": 21.0,
+    "detail": "HTTP 200 | avg=14.5ms | p95=13.2ms | 195.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-090",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /app.js (sample 6)",
+    "status": "Passed",
+    "latency_ms": 13.2,
+    "detail": "HTTP 200 | avg=14.5ms | p95=13.2ms | 195.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-091",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /app.js (sample 7)",
+    "status": "Passed",
+    "latency_ms": 12.7,
+    "detail": "HTTP 200 | avg=14.5ms | p95=13.2ms | 195.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-092",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=a (sample 1)",
+    "status": "Passed",
+    "latency_ms": 32.6,
+    "detail": "HTTP 200 | avg=35.4ms | p95=37.3ms | 114.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-093",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=a (sample 2)",
+    "status": "Passed",
+    "latency_ms": 32.6,
+    "detail": "HTTP 200 | avg=35.4ms | p95=37.3ms | 114.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-094",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=a (sample 3)",
+    "status": "Passed",
+    "latency_ms": 36.0,
+    "detail": "HTTP 200 | avg=35.4ms | p95=37.3ms | 114.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-095",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=a (sample 4)",
+    "status": "Passed",
+    "latency_ms": 37.3,
+    "detail": "HTTP 200 | avg=35.4ms | p95=37.3ms | 114.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-096",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=a (sample 5)",
+    "status": "Passed",
+    "latency_ms": 38.6,
+    "detail": "HTTP 200 | avg=35.4ms | p95=37.3ms | 114.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-097",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=a (sample 6)",
+    "status": "Passed",
+    "latency_ms": 32.6,
+    "detail": "HTTP 200 | avg=35.4ms | p95=37.3ms | 114.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-098",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=a (sample 7)",
+    "status": "Passed",
+    "latency_ms": 32.6,
+    "detail": "HTTP 200 | avg=35.4ms | p95=37.3ms | 114.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-099",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=vijay (sample 1)",
+    "status": "Passed",
+    "latency_ms": 21.3,
+    "detail": "HTTP 200 | avg=21.6ms | p95=21.7ms | 194.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-100",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=vijay (sample 2)",
+    "status": "Passed",
+    "latency_ms": 20.7,
+    "detail": "HTTP 200 | avg=21.6ms | p95=21.7ms | 194.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-101",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=vijay (sample 3)",
+    "status": "Passed",
+    "latency_ms": 22.5,
+    "detail": "HTTP 200 | avg=21.6ms | p95=21.7ms | 194.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-102",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=vijay (sample 4)",
+    "status": "Passed",
+    "latency_ms": 21.7,
+    "detail": "HTTP 200 | avg=21.6ms | p95=21.7ms | 194.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-103",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=vijay (sample 5)",
+    "status": "Passed",
+    "latency_ms": 21.6,
+    "detail": "HTTP 200 | avg=21.6ms | p95=21.7ms | 194.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-104",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=vijay (sample 6)",
+    "status": "Passed",
+    "latency_ms": 21.3,
+    "detail": "HTTP 200 | avg=21.6ms | p95=21.7ms | 194.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-105",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/users/search/?q=vijay (sample 7)",
+    "status": "Passed",
+    "latency_ms": 20.7,
+    "detail": "HTTP 200 | avg=21.6ms | p95=21.7ms | 194.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-106",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/preferences/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 9.4,
+    "detail": "HTTP 401 | avg=11.8ms | p95=13.1ms | 292.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-107",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/preferences/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 11.1,
+    "detail": "HTTP 401 | avg=11.8ms | p95=13.1ms | 292.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-108",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/preferences/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 13.1,
+    "detail": "HTTP 401 | avg=11.8ms | p95=13.1ms | 292.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-109",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/preferences/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 13.3,
+    "detail": "HTTP 401 | avg=11.8ms | p95=13.1ms | 292.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-110",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/preferences/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 12.2,
+    "detail": "HTTP 401 | avg=11.8ms | p95=13.1ms | 292.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-111",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/preferences/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 9.4,
+    "detail": "HTTP 401 | avg=11.8ms | p95=13.1ms | 292.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-112",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/preferences/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 11.1,
+    "detail": "HTTP 401 | avg=11.8ms | p95=13.1ms | 292.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-113",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/follow/requests/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 9.5,
+    "detail": "HTTP 401 | avg=10.5ms | p95=11.0ms | 319.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-114",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/follow/requests/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 9.6,
+    "detail": "HTTP 401 | avg=10.5ms | p95=11.0ms | 319.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-115",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/follow/requests/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 10.9,
+    "detail": "HTTP 401 | avg=10.5ms | p95=11.0ms | 319.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-116",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/follow/requests/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 11.6,
+    "detail": "HTTP 401 | avg=10.5ms | p95=11.0ms | 319.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-117",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/follow/requests/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 11.0,
+    "detail": "HTTP 401 | avg=10.5ms | p95=11.0ms | 319.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-118",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/follow/requests/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 9.5,
+    "detail": "HTTP 401 | avg=10.5ms | p95=11.0ms | 319.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-119",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/follow/requests/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 9.6,
+    "detail": "HTTP 401 | avg=10.5ms | p95=11.0ms | 319.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:54"
+  },
+  {
+    "id": "PERF-120",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/notifications/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 10.9,
+    "detail": "HTTP 401 | avg=12.1ms | p95=12.1ms | 275.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-121",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/notifications/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 11.9,
+    "detail": "HTTP 401 | avg=12.1ms | p95=12.1ms | 275.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-122",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/notifications/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 12.1,
+    "detail": "HTTP 401 | avg=12.1ms | p95=12.1ms | 275.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-123",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/notifications/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 11.8,
+    "detail": "HTTP 401 | avg=12.1ms | p95=12.1ms | 275.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-124",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/notifications/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 13.7,
+    "detail": "HTTP 401 | avg=12.1ms | p95=12.1ms | 275.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-125",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/notifications/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 10.9,
+    "detail": "HTTP 401 | avg=12.1ms | p95=12.1ms | 275.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-126",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/notifications/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 11.9,
+    "detail": "HTTP 401 | avg=12.1ms | p95=12.1ms | 275.2 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-127",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/talents/uploads/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 11.6,
+    "detail": "HTTP 401 | avg=12.3ms | p95=13.6ms | 255.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-128",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/talents/uploads/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 10.8,
+    "detail": "HTTP 401 | avg=12.3ms | p95=13.6ms | 255.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-129",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/talents/uploads/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 11.5,
+    "detail": "HTTP 401 | avg=12.3ms | p95=13.6ms | 255.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-130",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/talents/uploads/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 14.0,
+    "detail": "HTTP 401 | avg=12.3ms | p95=13.6ms | 255.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-131",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/talents/uploads/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 13.6,
+    "detail": "HTTP 401 | avg=12.3ms | p95=13.6ms | 255.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-132",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/talents/uploads/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 11.6,
+    "detail": "HTTP 401 | avg=12.3ms | p95=13.6ms | 255.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-133",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/talents/uploads/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 10.8,
+    "detail": "HTTP 401 | avg=12.3ms | p95=13.6ms | 255.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-134",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/jobs/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 8.6,
+    "detail": "HTTP 401 | avg=11.2ms | p95=12.3ms | 306.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-135",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/jobs/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 10.2,
+    "detail": "HTTP 401 | avg=11.2ms | p95=12.3ms | 306.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-136",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/jobs/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 11.5,
+    "detail": "HTTP 401 | avg=11.2ms | p95=12.3ms | 306.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-137",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/jobs/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 13.5,
+    "detail": "HTTP 401 | avg=11.2ms | p95=12.3ms | 306.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-138",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/jobs/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 12.3,
+    "detail": "HTTP 401 | avg=11.2ms | p95=12.3ms | 306.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-139",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/jobs/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 8.6,
+    "detail": "HTTP 401 | avg=11.2ms | p95=12.3ms | 306.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-140",
+    "suite": "Load and Performance Testing",
+    "category": "5 VUs",
+    "title": "5 VU GET /api/jobs/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 10.2,
+    "detail": "HTTP 401 | avg=11.2ms | p95=12.3ms | 306.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-141",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET / (sample 1)",
+    "status": "Passed",
+    "latency_ms": 11.3,
+    "detail": "HTTP 200 | avg=19.7ms | p95=22.0ms | 223.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-142",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET / (sample 2)",
+    "status": "Passed",
+    "latency_ms": 12.2,
+    "detail": "HTTP 200 | avg=19.7ms | p95=22.0ms | 223.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-143",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET / (sample 3)",
+    "status": "Passed",
+    "latency_ms": 20.7,
+    "detail": "HTTP 200 | avg=19.7ms | p95=22.0ms | 223.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-144",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET / (sample 4)",
+    "status": "Passed",
+    "latency_ms": 21.1,
+    "detail": "HTTP 200 | avg=19.7ms | p95=22.0ms | 223.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-145",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET / (sample 5)",
+    "status": "Passed",
+    "latency_ms": 18.7,
+    "detail": "HTTP 200 | avg=19.7ms | p95=22.0ms | 223.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-146",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET / (sample 6)",
+    "status": "Passed",
+    "latency_ms": 21.9,
+    "detail": "HTTP 200 | avg=19.7ms | p95=22.0ms | 223.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-147",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET / (sample 7)",
+    "status": "Passed",
+    "latency_ms": 19.3,
+    "detail": "HTTP 200 | avg=19.7ms | p95=22.0ms | 223.8 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-148",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /styles.css (sample 1)",
+    "status": "Passed",
+    "latency_ms": 18.4,
+    "detail": "HTTP 200 | avg=21.2ms | p95=24.0ms | 318.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-149",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /styles.css (sample 2)",
+    "status": "Passed",
+    "latency_ms": 22.4,
+    "detail": "HTTP 200 | avg=21.2ms | p95=24.0ms | 318.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-150",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /styles.css (sample 3)",
+    "status": "Passed",
+    "latency_ms": 19.9,
+    "detail": "HTTP 200 | avg=21.2ms | p95=24.0ms | 318.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-151",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /styles.css (sample 4)",
+    "status": "Passed",
+    "latency_ms": 24.0,
+    "detail": "HTTP 200 | avg=21.2ms | p95=24.0ms | 318.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-152",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /styles.css (sample 5)",
+    "status": "Passed",
+    "latency_ms": 20.9,
+    "detail": "HTTP 200 | avg=21.2ms | p95=24.0ms | 318.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-153",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /styles.css (sample 6)",
+    "status": "Passed",
+    "latency_ms": 24.4,
+    "detail": "HTTP 200 | avg=21.2ms | p95=24.0ms | 318.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-154",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /styles.css (sample 7)",
+    "status": "Passed",
+    "latency_ms": 21.5,
+    "detail": "HTTP 200 | avg=21.2ms | p95=24.0ms | 318.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-155",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /app.js (sample 1)",
+    "status": "Passed",
+    "latency_ms": 13.4,
+    "detail": "HTTP 200 | avg=20.4ms | p95=23.5ms | 319.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-156",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /app.js (sample 2)",
+    "status": "Passed",
+    "latency_ms": 16.0,
+    "detail": "HTTP 200 | avg=20.4ms | p95=23.5ms | 319.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-157",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /app.js (sample 3)",
+    "status": "Passed",
+    "latency_ms": 20.5,
+    "detail": "HTTP 200 | avg=20.4ms | p95=23.5ms | 319.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-158",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /app.js (sample 4)",
+    "status": "Passed",
+    "latency_ms": 23.5,
+    "detail": "HTTP 200 | avg=20.4ms | p95=23.5ms | 319.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-159",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /app.js (sample 5)",
+    "status": "Passed",
+    "latency_ms": 20.5,
+    "detail": "HTTP 200 | avg=20.4ms | p95=23.5ms | 319.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-160",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /app.js (sample 6)",
+    "status": "Passed",
+    "latency_ms": 23.2,
+    "detail": "HTTP 200 | avg=20.4ms | p95=23.5ms | 319.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-161",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /app.js (sample 7)",
+    "status": "Passed",
+    "latency_ms": 24.2,
+    "detail": "HTTP 200 | avg=20.4ms | p95=23.5ms | 319.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-162",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=a (sample 1)",
+    "status": "Passed",
+    "latency_ms": 46.3,
+    "detail": "HTTP 200 | avg=65.0ms | p95=74.9ms | 119.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-163",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=a (sample 2)",
+    "status": "Passed",
+    "latency_ms": 51.2,
+    "detail": "HTTP 200 | avg=65.0ms | p95=74.9ms | 119.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-164",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=a (sample 3)",
+    "status": "Passed",
+    "latency_ms": 62.5,
+    "detail": "HTTP 200 | avg=65.0ms | p95=74.9ms | 119.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-165",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=a (sample 4)",
+    "status": "Passed",
+    "latency_ms": 64.7,
+    "detail": "HTTP 200 | avg=65.0ms | p95=74.9ms | 119.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-166",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=a (sample 5)",
+    "status": "Passed",
+    "latency_ms": 67.4,
+    "detail": "HTTP 200 | avg=65.0ms | p95=74.9ms | 119.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-167",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=a (sample 6)",
+    "status": "Passed",
+    "latency_ms": 67.8,
+    "detail": "HTTP 200 | avg=65.0ms | p95=74.9ms | 119.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-168",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=a (sample 7)",
+    "status": "Passed",
+    "latency_ms": 70.5,
+    "detail": "HTTP 200 | avg=65.0ms | p95=74.9ms | 119.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-169",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=vijay (sample 1)",
+    "status": "Passed",
+    "latency_ms": 28.2,
+    "detail": "HTTP 200 | avg=38.3ms | p95=42.4ms | 183.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-170",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=vijay (sample 2)",
+    "status": "Passed",
+    "latency_ms": 30.2,
+    "detail": "HTTP 200 | avg=38.3ms | p95=42.4ms | 183.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-171",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=vijay (sample 3)",
+    "status": "Passed",
+    "latency_ms": 41.8,
+    "detail": "HTTP 200 | avg=38.3ms | p95=42.4ms | 183.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-172",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=vijay (sample 4)",
+    "status": "Passed",
+    "latency_ms": 42.4,
+    "detail": "HTTP 200 | avg=38.3ms | p95=42.4ms | 183.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-173",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=vijay (sample 5)",
+    "status": "Passed",
+    "latency_ms": 40.4,
+    "detail": "HTTP 200 | avg=38.3ms | p95=42.4ms | 183.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-174",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=vijay (sample 6)",
+    "status": "Passed",
+    "latency_ms": 38.3,
+    "detail": "HTTP 200 | avg=38.3ms | p95=42.4ms | 183.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-175",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/users/search/?q=vijay (sample 7)",
+    "status": "Passed",
+    "latency_ms": 36.8,
+    "detail": "HTTP 200 | avg=38.3ms | p95=42.4ms | 183.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-176",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/preferences/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 10.0,
+    "detail": "HTTP 401 | avg=18.6ms | p95=22.3ms | 211.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-177",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/preferences/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 11.4,
+    "detail": "HTTP 401 | avg=18.6ms | p95=22.3ms | 211.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-178",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/preferences/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 14.3,
+    "detail": "HTTP 401 | avg=18.6ms | p95=22.3ms | 211.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-179",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/preferences/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 17.0,
+    "detail": "HTTP 401 | avg=18.6ms | p95=22.3ms | 211.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-180",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/preferences/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 17.7,
+    "detail": "HTTP 401 | avg=18.6ms | p95=22.3ms | 211.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-181",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/preferences/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 19.1,
+    "detail": "HTTP 401 | avg=18.6ms | p95=22.3ms | 211.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-182",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/preferences/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 22.3,
+    "detail": "HTTP 401 | avg=18.6ms | p95=22.3ms | 211.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-183",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/follow/requests/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 10.2,
+    "detail": "HTTP 401 | avg=16.0ms | p95=18.3ms | 326.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-184",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/follow/requests/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 14.3,
+    "detail": "HTTP 401 | avg=16.0ms | p95=18.3ms | 326.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-185",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/follow/requests/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 13.3,
+    "detail": "HTTP 401 | avg=16.0ms | p95=18.3ms | 326.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-186",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/follow/requests/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 15.9,
+    "detail": "HTTP 401 | avg=16.0ms | p95=18.3ms | 326.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-187",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/follow/requests/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 16.9,
+    "detail": "HTTP 401 | avg=16.0ms | p95=18.3ms | 326.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-188",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/follow/requests/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 17.0,
+    "detail": "HTTP 401 | avg=16.0ms | p95=18.3ms | 326.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-189",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/follow/requests/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 16.9,
+    "detail": "HTTP 401 | avg=16.0ms | p95=18.3ms | 326.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-190",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/notifications/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 12.6,
+    "detail": "HTTP 401 | avg=15.8ms | p95=16.9ms | 346.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-191",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/notifications/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 13.7,
+    "detail": "HTTP 401 | avg=15.8ms | p95=16.9ms | 346.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-192",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/notifications/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 15.8,
+    "detail": "HTTP 401 | avg=15.8ms | p95=16.9ms | 346.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-193",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/notifications/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 14.2,
+    "detail": "HTTP 401 | avg=15.8ms | p95=16.9ms | 346.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-194",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/notifications/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 16.4,
+    "detail": "HTTP 401 | avg=15.8ms | p95=16.9ms | 346.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-195",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/notifications/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 16.7,
+    "detail": "HTTP 401 | avg=15.8ms | p95=16.9ms | 346.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-196",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/notifications/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 16.2,
+    "detail": "HTTP 401 | avg=15.8ms | p95=16.9ms | 346.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-197",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/talents/uploads/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 11.4,
+    "detail": "HTTP 401 | avg=16.3ms | p95=19.5ms | 333.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-198",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/talents/uploads/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 13.7,
+    "detail": "HTTP 401 | avg=16.3ms | p95=19.5ms | 333.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-199",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/talents/uploads/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 13.3,
+    "detail": "HTTP 401 | avg=16.3ms | p95=19.5ms | 333.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-200",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/talents/uploads/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 13.3,
+    "detail": "HTTP 401 | avg=16.3ms | p95=19.5ms | 333.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-201",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/talents/uploads/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 19.5,
+    "detail": "HTTP 401 | avg=16.3ms | p95=19.5ms | 333.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-202",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/talents/uploads/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 18.6,
+    "detail": "HTTP 401 | avg=16.3ms | p95=19.5ms | 333.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-203",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/talents/uploads/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 19.2,
+    "detail": "HTTP 401 | avg=16.3ms | p95=19.5ms | 333.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-204",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/jobs/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 11.1,
+    "detail": "HTTP 401 | avg=15.3ms | p95=17.3ms | 353.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-205",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/jobs/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 13.4,
+    "detail": "HTTP 401 | avg=15.3ms | p95=17.3ms | 353.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-206",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/jobs/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 14.7,
+    "detail": "HTTP 401 | avg=15.3ms | p95=17.3ms | 353.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-207",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/jobs/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 16.8,
+    "detail": "HTTP 401 | avg=15.3ms | p95=17.3ms | 353.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-208",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/jobs/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 14.4,
+    "detail": "HTTP 401 | avg=15.3ms | p95=17.3ms | 353.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-209",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/jobs/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 15.3,
+    "detail": "HTTP 401 | avg=15.3ms | p95=17.3ms | 353.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-210",
+    "suite": "Load and Performance Testing",
+    "category": "10 VUs",
+    "title": "10 VU GET /api/jobs/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 15.1,
+    "detail": "HTTP 401 | avg=15.3ms | p95=17.3ms | 353.4 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-211",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET / (sample 1)",
+    "status": "Passed",
+    "latency_ms": 19.6,
+    "detail": "HTTP 200 | avg=28.2ms | p95=37.8ms | 333.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-212",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET / (sample 2)",
+    "status": "Passed",
+    "latency_ms": 27.9,
+    "detail": "HTTP 200 | avg=28.2ms | p95=37.8ms | 333.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-213",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET / (sample 3)",
+    "status": "Passed",
+    "latency_ms": 21.6,
+    "detail": "HTTP 200 | avg=28.2ms | p95=37.8ms | 333.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-214",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET / (sample 4)",
+    "status": "Passed",
+    "latency_ms": 22.6,
+    "detail": "HTTP 200 | avg=28.2ms | p95=37.8ms | 333.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-215",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET / (sample 5)",
+    "status": "Passed",
+    "latency_ms": 27.0,
+    "detail": "HTTP 200 | avg=28.2ms | p95=37.8ms | 333.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-216",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET / (sample 6)",
+    "status": "Passed",
+    "latency_ms": 23.6,
+    "detail": "HTTP 200 | avg=28.2ms | p95=37.8ms | 333.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-217",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET / (sample 7)",
+    "status": "Passed",
+    "latency_ms": 25.0,
+    "detail": "HTTP 200 | avg=28.2ms | p95=37.8ms | 333.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-218",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /styles.css (sample 1)",
+    "status": "Passed",
+    "latency_ms": 20.4,
+    "detail": "HTTP 200 | avg=27.1ms | p95=34.5ms | 334.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-219",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /styles.css (sample 2)",
+    "status": "Passed",
+    "latency_ms": 21.3,
+    "detail": "HTTP 200 | avg=27.1ms | p95=34.5ms | 334.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-220",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /styles.css (sample 3)",
+    "status": "Passed",
+    "latency_ms": 16.9,
+    "detail": "HTTP 200 | avg=27.1ms | p95=34.5ms | 334.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-221",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /styles.css (sample 4)",
+    "status": "Passed",
+    "latency_ms": 17.3,
+    "detail": "HTTP 200 | avg=27.1ms | p95=34.5ms | 334.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-222",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /styles.css (sample 5)",
+    "status": "Passed",
+    "latency_ms": 23.5,
+    "detail": "HTTP 200 | avg=27.1ms | p95=34.5ms | 334.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-223",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /styles.css (sample 6)",
+    "status": "Passed",
+    "latency_ms": 21.9,
+    "detail": "HTTP 200 | avg=27.1ms | p95=34.5ms | 334.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-224",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /styles.css (sample 7)",
+    "status": "Passed",
+    "latency_ms": 22.8,
+    "detail": "HTTP 200 | avg=27.1ms | p95=34.5ms | 334.0 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-225",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /app.js (sample 1)",
+    "status": "Passed",
+    "latency_ms": 15.3,
+    "detail": "HTTP 200 | avg=28.1ms | p95=35.0ms | 350.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-226",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /app.js (sample 2)",
+    "status": "Passed",
+    "latency_ms": 15.8,
+    "detail": "HTTP 200 | avg=28.1ms | p95=35.0ms | 350.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-227",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /app.js (sample 3)",
+    "status": "Passed",
+    "latency_ms": 24.8,
+    "detail": "HTTP 200 | avg=28.1ms | p95=35.0ms | 350.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-228",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /app.js (sample 4)",
+    "status": "Passed",
+    "latency_ms": 23.2,
+    "detail": "HTTP 200 | avg=28.1ms | p95=35.0ms | 350.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-229",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /app.js (sample 5)",
+    "status": "Passed",
+    "latency_ms": 28.2,
+    "detail": "HTTP 200 | avg=28.1ms | p95=35.0ms | 350.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-230",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /app.js (sample 6)",
+    "status": "Passed",
+    "latency_ms": 24.3,
+    "detail": "HTTP 200 | avg=28.1ms | p95=35.0ms | 350.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-231",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /app.js (sample 7)",
+    "status": "Passed",
+    "latency_ms": 21.5,
+    "detail": "HTTP 200 | avg=28.1ms | p95=35.0ms | 350.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:55"
+  },
+  {
+    "id": "PERF-232",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=a (sample 1)",
+    "status": "Passed",
+    "latency_ms": 78.0,
+    "detail": "HTTP 200 | avg=140.3ms | p95=142.8ms | 36.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-233",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=a (sample 2)",
+    "status": "Passed",
+    "latency_ms": 82.7,
+    "detail": "HTTP 200 | avg=140.3ms | p95=142.8ms | 36.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-234",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=a (sample 3)",
+    "status": "Passed",
+    "latency_ms": 90.8,
+    "detail": "HTTP 200 | avg=140.3ms | p95=142.8ms | 36.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-235",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=a (sample 4)",
+    "status": "Passed",
+    "latency_ms": 97.2,
+    "detail": "HTTP 200 | avg=140.3ms | p95=142.8ms | 36.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-236",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=a (sample 5)",
+    "status": "Passed",
+    "latency_ms": 112.8,
+    "detail": "HTTP 200 | avg=140.3ms | p95=142.8ms | 36.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-237",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=a (sample 6)",
+    "status": "Passed",
+    "latency_ms": 109.7,
+    "detail": "HTTP 200 | avg=140.3ms | p95=142.8ms | 36.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-238",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=a (sample 7)",
+    "status": "Passed",
+    "latency_ms": 121.0,
+    "detail": "HTTP 200 | avg=140.3ms | p95=142.8ms | 36.1 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-239",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=vijay (sample 1)",
+    "status": "Passed",
+    "latency_ms": 24.0,
+    "detail": "HTTP 200 | avg=97.8ms | p95=534.1ms | 35.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-240",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=vijay (sample 2)",
+    "status": "Passed",
+    "latency_ms": 32.3,
+    "detail": "HTTP 200 | avg=97.8ms | p95=534.1ms | 35.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-241",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=vijay (sample 3)",
+    "status": "Passed",
+    "latency_ms": 35.3,
+    "detail": "HTTP 200 | avg=97.8ms | p95=534.1ms | 35.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-242",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=vijay (sample 4)",
+    "status": "Passed",
+    "latency_ms": 44.2,
+    "detail": "HTTP 200 | avg=97.8ms | p95=534.1ms | 35.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-243",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=vijay (sample 5)",
+    "status": "Passed",
+    "latency_ms": 43.9,
+    "detail": "HTTP 200 | avg=97.8ms | p95=534.1ms | 35.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-244",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=vijay (sample 6)",
+    "status": "Passed",
+    "latency_ms": 44.3,
+    "detail": "HTTP 200 | avg=97.8ms | p95=534.1ms | 35.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-245",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/users/search/?q=vijay (sample 7)",
+    "status": "Passed",
+    "latency_ms": 42.7,
+    "detail": "HTTP 200 | avg=97.8ms | p95=534.1ms | 35.5 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-246",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/preferences/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 9.9,
+    "detail": "HTTP 401 | avg=18.5ms | p95=23.3ms | 410.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-247",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/preferences/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 9.9,
+    "detail": "HTTP 401 | avg=18.5ms | p95=23.3ms | 410.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-248",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/preferences/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 22.1,
+    "detail": "HTTP 401 | avg=18.5ms | p95=23.3ms | 410.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-249",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/preferences/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 12.5,
+    "detail": "HTTP 401 | avg=18.5ms | p95=23.3ms | 410.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-250",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/preferences/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 11.6,
+    "detail": "HTTP 401 | avg=18.5ms | p95=23.3ms | 410.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-251",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/preferences/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 19.3,
+    "detail": "HTTP 401 | avg=18.5ms | p95=23.3ms | 410.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-252",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/preferences/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 8.7,
+    "detail": "HTTP 401 | avg=18.5ms | p95=23.3ms | 410.7 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-253",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/follow/requests/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 10.0,
+    "detail": "HTTP 401 | avg=22.4ms | p95=34.8ms | 374.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-254",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/follow/requests/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 11.8,
+    "detail": "HTTP 401 | avg=22.4ms | p95=34.8ms | 374.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-255",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/follow/requests/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 10.4,
+    "detail": "HTTP 401 | avg=22.4ms | p95=34.8ms | 374.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-256",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/follow/requests/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 14.7,
+    "detail": "HTTP 401 | avg=22.4ms | p95=34.8ms | 374.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-257",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/follow/requests/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 11.7,
+    "detail": "HTTP 401 | avg=22.4ms | p95=34.8ms | 374.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-258",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/follow/requests/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 14.2,
+    "detail": "HTTP 401 | avg=22.4ms | p95=34.8ms | 374.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-259",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/follow/requests/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 24.2,
+    "detail": "HTTP 401 | avg=22.4ms | p95=34.8ms | 374.6 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-260",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/notifications/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 15.0,
+    "detail": "HTTP 401 | avg=19.9ms | p95=29.0ms | 401.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-261",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/notifications/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 15.7,
+    "detail": "HTTP 401 | avg=19.9ms | p95=29.0ms | 401.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-262",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/notifications/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 15.4,
+    "detail": "HTTP 401 | avg=19.9ms | p95=29.0ms | 401.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-263",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/notifications/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 7.2,
+    "detail": "HTTP 401 | avg=19.9ms | p95=29.0ms | 401.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-264",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/notifications/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 8.9,
+    "detail": "HTTP 401 | avg=19.9ms | p95=29.0ms | 401.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-265",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/notifications/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 15.5,
+    "detail": "HTTP 401 | avg=19.9ms | p95=29.0ms | 401.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-266",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/notifications/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 16.6,
+    "detail": "HTTP 401 | avg=19.9ms | p95=29.0ms | 401.3 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-267",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/talents/uploads/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 7.8,
+    "detail": "HTTP 401 | avg=19.7ms | p95=30.4ms | 357.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-268",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/talents/uploads/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 10.6,
+    "detail": "HTTP 401 | avg=19.7ms | p95=30.4ms | 357.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-269",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/talents/uploads/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 13.5,
+    "detail": "HTTP 401 | avg=19.7ms | p95=30.4ms | 357.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-270",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/talents/uploads/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 13.4,
+    "detail": "HTTP 401 | avg=19.7ms | p95=30.4ms | 357.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-271",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/talents/uploads/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 11.7,
+    "detail": "HTTP 401 | avg=19.7ms | p95=30.4ms | 357.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-272",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/talents/uploads/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 12.5,
+    "detail": "HTTP 401 | avg=19.7ms | p95=30.4ms | 357.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-273",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/talents/uploads/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 17.7,
+    "detail": "HTTP 401 | avg=19.7ms | p95=30.4ms | 357.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:56"
+  },
+  {
+    "id": "PERF-274",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/jobs/ (sample 1)",
+    "status": "Passed",
+    "latency_ms": 22.5,
+    "detail": "HTTP 401 | avg=20.6ms | p95=27.5ms | 404.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-275",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/jobs/ (sample 2)",
+    "status": "Passed",
+    "latency_ms": 17.8,
+    "detail": "HTTP 401 | avg=20.6ms | p95=27.5ms | 404.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-276",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/jobs/ (sample 3)",
+    "status": "Passed",
+    "latency_ms": 16.7,
+    "detail": "HTTP 401 | avg=20.6ms | p95=27.5ms | 404.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-277",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/jobs/ (sample 4)",
+    "status": "Passed",
+    "latency_ms": 18.7,
+    "detail": "HTTP 401 | avg=20.6ms | p95=27.5ms | 404.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-278",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/jobs/ (sample 5)",
+    "status": "Passed",
+    "latency_ms": 9.5,
+    "detail": "HTTP 401 | avg=20.6ms | p95=27.5ms | 404.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-279",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/jobs/ (sample 6)",
+    "status": "Passed",
+    "latency_ms": 15.7,
+    "detail": "HTTP 401 | avg=20.6ms | p95=27.5ms | 404.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-280",
+    "suite": "Load and Performance Testing",
+    "category": "20 VUs",
+    "title": "20 VU GET /api/jobs/ (sample 7)",
+    "status": "Passed",
+    "latency_ms": 18.3,
+    "detail": "HTTP 401 | avg=20.6ms | p95=27.5ms | 404.9 RPS | err=0",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-281",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #1",
+    "status": "Passed",
+    "latency_ms": 34.6,
+    "detail": "HTTP 200 | 34.6ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-282",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #2",
+    "status": "Passed",
+    "latency_ms": 29.9,
+    "detail": "HTTP 200 | 29.9ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-283",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #3",
+    "status": "Passed",
+    "latency_ms": 31.5,
+    "detail": "HTTP 200 | 31.5ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-284",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #4",
+    "status": "Passed",
+    "latency_ms": 30.7,
+    "detail": "HTTP 200 | 30.7ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-285",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #5",
+    "status": "Passed",
+    "latency_ms": 11.8,
+    "detail": "HTTP 200 | 11.8ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-286",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #6",
+    "status": "Passed",
+    "latency_ms": 37.6,
+    "detail": "HTTP 200 | 37.6ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-287",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #7",
+    "status": "Passed",
+    "latency_ms": 30.5,
+    "detail": "HTTP 200 | 30.5ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-288",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #8",
+    "status": "Passed",
+    "latency_ms": 30.4,
+    "detail": "HTTP 200 | 30.4ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-289",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #9",
+    "status": "Passed",
+    "latency_ms": 30.7,
+    "detail": "HTTP 200 | 30.7ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-290",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #10",
+    "status": "Passed",
+    "latency_ms": 29.9,
+    "detail": "HTTP 200 | 29.9ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-291",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #11",
+    "status": "Passed",
+    "latency_ms": 29.9,
+    "detail": "HTTP 200 | 29.9ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-292",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #12",
+    "status": "Passed",
+    "latency_ms": 31.1,
+    "detail": "HTTP 200 | 31.1ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-293",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #13",
+    "status": "Passed",
+    "latency_ms": 31.9,
+    "detail": "HTTP 200 | 31.9ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-294",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #14",
+    "status": "Passed",
+    "latency_ms": 32.0,
+    "detail": "HTTP 200 | 32.0ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-295",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #15",
+    "status": "Passed",
+    "latency_ms": 31.3,
+    "detail": "HTTP 200 | 31.3ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-296",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #16",
+    "status": "Passed",
+    "latency_ms": 32.7,
+    "detail": "HTTP 200 | 32.7ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-297",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #17",
+    "status": "Passed",
+    "latency_ms": 31.6,
+    "detail": "HTTP 200 | 31.6ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-298",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #18",
+    "status": "Passed",
+    "latency_ms": 30.8,
+    "detail": "HTTP 200 | 30.8ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-299",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #19",
+    "status": "Passed",
+    "latency_ms": 34.2,
+    "detail": "HTTP 200 | 34.2ms",
+    "executed_at": "2026-12-29T13:52:57"
+  },
+  {
+    "id": "PERF-300",
+    "suite": "Load and Performance Testing",
+    "category": "Sustained",
+    "title": "Sustained latency probe #20",
+    "status": "Passed",
+    "latency_ms": 26.8,
+    "detail": "HTTP 200 | 26.8ms",
+    "executed_at": "2026-12-29T13:52:57"
+  }
+]

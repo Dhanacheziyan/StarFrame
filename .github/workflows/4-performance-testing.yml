@@ -1,0 +1,47 @@
+name: "4. Load and Performance Testing"
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  performance-tests:
+    runs-on: ubuntu-latest
+    env:
+      USE_SQLITE: "true"
+      DJANGO_DEBUG: "True"
+      DJANGO_ALLOWED_HOSTS: "127.0.0.1,localhost"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r backend/requirements.txt
+          pip install -r testing/requirements.txt
+
+      - name: Migrate & start Django server
+        run: |
+          cd backend
+          python manage.py makemigrations api
+          python manage.py migrate --noinput
+          nohup python manage.py runserver 127.0.0.1:8000 --noreload > /tmp/django.log 2>&1 &
+          for i in $(seq 1 20); do curl -sf http://127.0.0.1:8000/ && break; sleep 1; done
+
+      - name: Run 300 real Load & Performance checks (1/5/10/20 VUs)
+        run: python testing/performance/run_performance_tests.py
+
+      - name: Generate Excel report
+        run: python testing/generate_excel_report.py
+
+      - name: Upload Performance test artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: performance-test-results
+          path: |
+            testing/performance/results.json
+            testing/test-cases/Complete_Software_Testing_Suite.xlsx

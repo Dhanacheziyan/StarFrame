@@ -164,7 +164,7 @@ async function fetchServerNotifications() {
     const res = await fetch(`${API_BASE}/notifications/`, { headers });
     if (!res.ok) return;
     const rows = await res.json();
-    const list = document.getElementById("notifList");
+    const list = document.getElementById("notificationsList");
     if (!list || !Array.isArray(rows) || !rows.length) return;
     list.innerHTML = rows.map((n) => `
       <div class="card" style="padding:14px;border-left:4px solid ${n.is_read ? "var(--line)" : "var(--blue)"};">
