@@ -175,8 +175,9 @@ def main():
                    "Passed" if natural else "Failed", src[:80])
             idx += 1
     except Exception as exc:
+        err_msg = f"{type(exc).__name__}: {str(exc)[:140]}"
         for vp in ["Desktop 1440x900", "Tablet 768x1024", "Mobile 390x844", "Forgot Password flow", "Back to Login flow"]:
-            record(idx, "Browser", f"Selenium check: {vp}", "Blocked", f"Browser/Server unavailable: {type(exc).__name__}")
+            record(idx, "Browser", f"Selenium check: {vp}", "Blocked", err_msg)
             idx += 1
     finally:
         if driver:

@@ -22,6 +22,8 @@ jobs:
 
       - uses: browser-actions/setup-chrome@v1
         id: setup-chrome
+        with:
+          install-chromedriver: true
 
       - name: Install backend & testing dependencies
         run: |
@@ -39,6 +41,7 @@ jobs:
       - name: Execute all 4 test suites (1,200 real checks) + Excel
         env:
           CHROME_BINARY: ${{ steps.setup-chrome.outputs.chrome-path }}
+          CHROMEDRIVER_PATH: ${{ steps.setup-chrome.outputs.chromedriver-path }}
         run: python testing/run_all.py
 
       - name: Publish Master Test Report summary

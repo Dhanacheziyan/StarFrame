@@ -21,6 +21,8 @@ jobs:
 
       - uses: browser-actions/setup-chrome@v1
         id: setup-chrome
+        with:
+          install-chromedriver: true
 
       - name: Install dependencies
         run: |
@@ -38,6 +40,7 @@ jobs:
       - name: Run 300 real Website checks (Selenium + Headless Chrome)
         env:
           CHROME_BINARY: ${{ steps.setup-chrome.outputs.chrome-path }}
+          CHROMEDRIVER_PATH: ${{ steps.setup-chrome.outputs.chromedriver-path }}
         run: python testing/website/run_website_tests.py
 
       - name: Generate Excel report
