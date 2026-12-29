@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Application Theme -->
+    <style name="Theme.StarFrame" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sf_gold_primary</item>
+        <item name="colorPrimaryVariant">@color/sf_gold_light</item>
+        <item name="colorOnPrimary">@color/sf_bg_midnight</item>
+        <item name="colorSecondary">@color/sf_crimson</item>
+        <item name="colorOnSecondary">@color/sf_white</item>
+        <item name="android:windowBackground">@color/sf_surface_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Full-screen Theatre Splash Theme (prevents cold-start white flash) -->
+    <style name="Theme.StarFrame.Splash" parent="Theme.StarFrame">
+        <item name="android:windowBackground">@drawable/bg_splash_spotlight</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

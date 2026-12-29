@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sf_surface_bg"
+    android:orientation="vertical"
+    tools:context=".PostAuditionFragment">
+
+    <!-- Sticky Fixed Royal Blue Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_rounded_blue_header"
+        android:elevation="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="14dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="22dp">
+
+        <ImageButton
+            android:id="@+id/btnPostAuditionBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cineai_back_desc"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrow_back" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:text="Post an Audition"
+                android:textColor="@color/sf_white"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="sans-serif"
+                android:text="Broadcast casting calls to all StarFrame users"
+                android:textColor="#E2E8F0"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Scrollable Form Under Sticky Header -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="18dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="40dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:text="Casting Call Details"
+                android:textColor="@color/sf_text_primary"
+                android:textSize="16sp" />
+
+            <!-- Project / Film Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_white_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Project / Film Title *"
+                    android:textColor="@color/sf_text_muted"
+                    android:textSize="11sp" />
+
+                <EditText
+                    android:id="@+id/etAuditionProject"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:hint="e.g., Midnight Express (Feature Film)"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences"
+                    android:paddingTop="4dp"
+                    android:textColor="@color/sf_text_primary"
+                    android:textColorHint="@color/sf_text_subtle"
+                    android:textSize="14.5sp" />
+
+            </LinearLayout>
+
+            <!-- Role / Crew Needed -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_white_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Role / Crew Needed *"
+                    android:textColor="@color/sf_text_muted"
+                    android:textSize="11sp" />
+
+                <EditText
+                    android:id="@+id/etAuditionRole"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:hint="e.g., Lead Actor, DOP, Assistant Director"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences"
+                    android:paddingTop="4dp"
+                    android:textColor="@color/sf_text_primary"
+                    android:textColorHint="@color/sf_text_subtle"
+                    android:textSize="14.5sp" />
+
+            </LinearLayout>
+
+            <!-- City -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_white_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="City"
+                    android:textColor="@color/sf_text_muted"
+                    android:textSize="11sp" />
+
+                <EditText
+                    android:id="@+id/etAuditionCity"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:hint="e.g., Chennai"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapWords"
+                    android:paddingTop="4dp"
+                    android:textColor="@color/sf_text_primary"
+                    android:textColorHint="@color/sf_text_subtle"
+                    android:textSize="14.5sp" />
+
+            </LinearLayout>
+
+            <!-- Audition Date & Time -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_white_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Audition Date &amp; Time"
+                    android:textColor="@color/sf_text_muted"
+                    android:textSize="11sp" />
+
+                <EditText
+                    android:id="@+id/etAuditionDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:hint="e.g., Jan 22, 2027 · 10:00 AM"
+                    android:importantForAutofill="no"
+                    android:inputType="text"
+                    android:paddingTop="4dp"
+                    android:textColor="@color/sf_text_primary"
+                    android:textColorHint="@color/sf_text_subtle"
+                    android:textSize="14.5sp" />
+
+            </LinearLayout>
+
+            <!-- Venue / Online Link -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_white_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Venue / Online Link"
+                    android:textColor="@color/sf_text_muted"
+                    android:textSize="11sp" />
+
+                <EditText
+                    android:id="@+id/etAuditionVenue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:hint="e.g., Vadapalani Studio Hall B"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences"
+                    android:paddingTop="4dp"
+                    android:textColor="@color/sf_text_primary"
+                    android:textColorHint="@color/sf_text_subtle"
+                    android:textSize="14.5sp" />
+
+            </LinearLayout>
+
+            <!-- Crimson Broadcast Button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnBroadcastAudition"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_crimson_pill"
+                android:fontFamily="sans-serif-bold"
+                android:stateListAnimator="@null"
+                android:text="Broadcast Audition"
+                android:textAllCaps="false"
+                android:textColor="@color/sf_white"
+                android:textSize="15.5sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

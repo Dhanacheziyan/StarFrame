@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder cinema clapperboard illustration (swap with Figma export image when ready) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+
+    <!-- Dark cosmic studio backdrop -->
+    <path android:pathData="M0,0 L320,0 L320,240 L0,240 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="240"
+                android:type="linear">
+                <item android:color="#171C36" android:offset="0" />
+                <item android:color="#0F1326" android:offset="0.55" />
+                <item android:color="#1D1230" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft neon glow halo behind clapperboard -->
+    <path android:pathData="M160,122 m-92,0 a92,92 0 1,0 184,0 a92,92 0 1,0 -184,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="122"
+                android:gradientRadius="92"
+                android:type="radial">
+                <item android:color="#4D7C3AED" android:offset="0" />
+                <item android:color="#1AEC4899" android:offset="0.55" />
+                <item android:color="#000F1326" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Clapperboard body -->
+    <path
+        android:pathData="M78,104 L242,104 Q248,104 248,110 L248,186 Q248,194 240,194 L80,194 Q72,194 72,186 L72,110 Q72,104 78,104 Z"
+        android:fillColor="#111524"
+        android:strokeWidth="2.5"
+        android:strokeColor="#7C3AED" />
+
+    <!-- Slate inner grid lines -->
+    <path
+        android:pathData="M90,130 L230,130 M90,152 L230,152 M90,174 L176,174 M160,130 L160,152"
+        android:strokeWidth="1.5"
+        android:strokeColor="#334155"
+        android:strokeLineCap="round" />
+
+    <!-- Subtle label accents on slate -->
+    <path
+        android:pathData="M92,117 L130,117"
+        android:strokeWidth="3"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M192,117 L228,117"
+        android:strokeWidth="3"
+        android:strokeColor="#EC4899"
+        android:strokeLineCap="round" />
+
+    <!-- Lower hinge bar -->
+    <path
+        android:pathData="M72,96 L248,96 L248,108 L72,108 Z"
+        android:fillColor="#1E243B" />
+
+    <!-- Lower bar diagonal white/gold stripes -->
+    <path
+        android:pathData="M92,96 L108,96 L96,108 L80,108 Z M128,96 L144,96 L132,108 L116,108 Z M164,96 L180,96 L168,108 L152,108 Z M200,96 L216,96 L204,108 L188,108 Z"
+        android:fillColor="#E2E8F0" />
+
+    <!-- Top hinged clapper arm (tilted open) -->
+    <group
+        android:pivotX="76"
+        android:pivotY="96"
+        android:rotation="-14">
+        <path
+            android:pathData="M72,72 L248,72 Q252,72 252,76 L252,92 L72,92 Z"
+            android:fillColor="#1E243B"
+            android:strokeWidth="1.5"
+            android:strokeColor="#EC4899" />
+        <path
+            android:pathData="M94,72 L110,72 L98,92 L82,92 Z M130,72 L146,72 L134,92 L118,92 Z M166,72 L182,72 L170,92 L154,92 Z M202,72 L218,72 L206,92 L190,92 Z"
+            android:fillColor="#F59E0B" />
+    </group>
+
+    <!-- Hinge pivot rivet -->
+    <path
+        android:pathData="M82,97 A4.5,4.5 0 1,1 81.99,97 Z"
+        android:fillColor="#FCD34D" />
+
+    <!-- Ambient tiny stars -->
+    <path
+        android:pathData="M42,46 L44,50 L48,52 L44,54 L42,58 L40,54 L36,52 L40,50 Z"
+        android:fillColor="#FCD34D" />
+    <path
+        android:pathData="M276,62 L277.5,65 L281,66.5 L277.5,68 L276,71 L274.5,68 L271,66.5 L274.5,65 Z"
+        android:fillColor="#EC4899" />
+    <path
+        android:pathData="M268,184 A2.5,2.5 0 1,1 267.99,184 Z"
+        android:fillColor="#2563EB" />
+    <path
+        android:pathData="M50,170 A2,2 0 1,1 49.99,170 Z"
+        android:fillColor="#7C3AED" />
+
+</vector>

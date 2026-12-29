@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder Slide 3: Editing Suite & Color Grading Timeline (swap with real photo anytime) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+
+    <!-- Dark cosmic violet backdrop -->
+    <path android:pathData="M0,0 L320,0 L320,240 L0,240 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="240"
+                android:type="linear">
+                <item android:color="#18102B" android:offset="0" />
+                <item android:color="#0E1226" android:offset="0.55" />
+                <item android:color="#1F1228" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft neon magenta-purple aura -->
+    <path android:pathData="M160,118 m-100,0 a100,100 0 1,0 200,0 a100,100 0 1,0 -200,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="118"
+                android:gradientRadius="100"
+                android:type="radial">
+                <item android:color="#40EC4899" android:offset="0" />
+                <item android:color="#227C3AED" android:offset="0.55" />
+                <item android:color="#000E1226" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Monitor frame -->
+    <path
+        android:pathData="M56,42 L264,42 Q272,42 272,50 L272,188 Q272,196 264,196 L56,196 Q48,196 48,188 L48,50 Q48,42 56,42 Z"
+        android:fillColor="#111524"
+        android:strokeWidth="2.5"
+        android:strokeColor="#EC4899" />
+
+    <!-- Preview viewport inside monitor -->
+    <path
+        android:pathData="M64,58 L256,58 L256,126 L64,126 Z"
+        android:fillColor="#1A213A" />
+
+    <!-- Play icon inside preview -->
+    <path
+        android:pathData="M150,80 L176,92 L150,104 Z"
+        android:fillColor="#FCD34D" />
+
+    <!-- Timeline video track 1 (purple) -->
+    <path
+        android:pathData="M64,138 L142,138 L142,150 L64,150 Z"
+        android:fillColor="#7C3AED" />
+    <path
+        android:pathData="M148,138 L256,138 L256,150 L148,150 Z"
+        android:fillColor="#2563EB" />
+
+    <!-- Timeline audio track 2 (cyan & amber) -->
+    <path
+        android:pathData="M64,158 L194,158 L194,168 L64,168 Z"
+        android:fillColor="#38BDF8" />
+    <path
+        android:pathData="M200,158 L256,158 L256,168 L200,168 Z"
+        android:fillColor="#F59E0B" />
+
+    <!-- Timeline cut marker track 3 (magenta) -->
+    <path
+        android:pathData="M88,176 L232,176 L232,184 L88,184 Z"
+        android:fillColor="#EC4899" />
+
+    <!-- Playhead vertical gold needle -->
+    <path
+        android:pathData="M145,132 L145,188"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FCD34D"
+        android:strokeLineCap="round" />
+
+</vector>

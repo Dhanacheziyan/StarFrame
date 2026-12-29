@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:background="@drawable/bg_onboarding_neon_card"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <!-- Creator Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvReelCreator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:textColor="@color/sf_white"
+                android:textSize="14.5sp"
+                tools:text="Meera Sundar" />
+
+            <TextView
+                android:id="@+id/tvReelCreatorRole"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:textColor="@color/sf_text_gray"
+                android:textSize="12sp"
+                tools:text="Cinematographer (DOP)" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_preference_chip"
+            android:fontFamily="sans-serif-medium"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:text="@string/home_reel_original_badge"
+            android:textColor="@color/sf_gold_light"
+            android:textSize="10sp" />
+
+    </LinearLayout>
+
+    <!-- Native Media3 ExoPlayer Container (original user-uploaded reels only) -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="196dp"
+        android:layout_marginTop="12dp"
+        app:cardBackgroundColor="@color/sf_input_bg"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.media3.ui.PlayerView
+                android:id="@+id/playerViewReel"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone"
+                app:show_buffering="when_playing"
+                app:use_controller="true" />
+
+            <!-- Original shot-list preview placeholder when no uploaded video URI is attached -->
+            <LinearLayout
+                android:id="@+id/layoutReelPlaceholder"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/sf_input_bg"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <ImageView
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:contentDescription="@string/home_reel_tap_to_play"
+                    android:src="@drawable/ic_play_circle"
+                    app:tint="@color/sf_cyan_link" />
+
+                <TextView
+                    android:id="@+id/tvPlaceholderStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:text="@string/home_reel_no_video"
+                    android:textColor="@color/sf_text_gray"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tvReelTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif-bold"
+        android:textColor="@color/sf_white"
+        android:textSize="15sp"
+        tools:text="Monsoon Alley — Night Anamorphic Shot-List" />
+
+    <TextView
+        android:id="@+id/tvReelMeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="sans-serif"
+        android:lineSpacingExtra="2dp"
+        android:textColor="@color/sf_text_gray"
+        android:textSize="12.5sp"
+        tools:text="35mm T1.5 · Gimbal Push-in · Warm Tungsten Key + Teal Rim" />
+
+</LinearLayout>

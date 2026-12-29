@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/sf_surface_card"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Royal Blue Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/sf_header_blue"
+            android:gravity="top"
+            android:orientation="horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_crimson_pill"
+                    android:fontFamily="sans-serif-bold"
+                    android:letterSpacing="0.06"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="3dp"
+                    android:text="APPLY FOR AUDITION"
+                    android:textColor="@color/sf_white"
+                    android:textSize="9.5sp" />
+
+                <TextView
+                    android:id="@+id/tvApplyProject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="Midnight Express (Feature)"
+                    android:textColor="@color/sf_white"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/tvApplyRole"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="sans-serif"
+                    android:text="Role: Lead Actor &amp; Support Cast"
+                    android:textColor="#E2E8F0"
+                    android:textSize="12.5sp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnApplyClose"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_circle_profile_btn"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="×"
+                android:textColor="@color/sf_white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Clean Rounded Input Form -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:letterSpacing="0.04"
+                android:text="FULL NAME *"
+                android:textColor="@color/sf_text_muted"
+                android:textSize="10.5sp" />
+
+            <EditText
+                android:id="@+id/etApplyName"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_chip_white_inactive"
+                android:hint="Enter your full name"
+                android:importantForAutofill="no"
+                android:inputType="textPersonName|textCapWords"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/sf_text_primary"
+                android:textColorHint="@color/sf_text_subtle"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fontFamily="sans-serif-bold"
+                android:letterSpacing="0.04"
+                android:text="PHONE / WHATSAPP"
+                android:textColor="@color/sf_text_muted"
+                android:textSize="10.5sp" />
+
+            <EditText
+                android:id="@+id/etApplyPhone"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_chip_white_inactive"
+                android:hint="+91 00000 00000"
+                android:importantForAutofill="no"
+                android:inputType="phone"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/sf_text_primary"
+                android:textColorHint="@color/sf_text_subtle"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fontFamily="sans-serif-bold"
+                android:letterSpacing="0.04"
+                android:text="PORTFOLIO / SHOWREEL LINK"
+                android:textColor="@color/sf_text_muted"
+                android:textSize="10.5sp" />
+
+            <EditText
+                android:id="@+id/etApplyPortfolio"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_chip_white_inactive"
+                android:hint="https://starframe.app/u/creator"
+                android:importantForAutofill="no"
+                android:inputType="textUri"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/sf_text_blue"
+                android:textColorHint="@color/sf_text_subtle"
+                android:textSize="13.5sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fontFamily="sans-serif-bold"
+                android:letterSpacing="0.04"
+                android:text="SHORT NOTE"
+                android:textColor="@color/sf_text_muted"
+                android:textSize="10.5sp" />
+
+            <EditText
+                android:id="@+id/etApplyNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_chip_white_inactive"
+                android:gravity="top|start"
+                android:hint="Your experience, look, or availability..."
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minLines="3"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="12dp"
+                android:textColor="@color/sf_text_primary"
+                android:textColorHint="@color/sf_text_subtle"
+                android:textSize="13.5sp" />
+
+            <!-- Buttons Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnApplyCancel"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip_white_inactive"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="Cancel"
+                    android:textColor="@color/sf_text_primary"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/btnApplySubmit"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_crimson_pill"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="Submit Application"
+                    android:textColor="@color/sf_white"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

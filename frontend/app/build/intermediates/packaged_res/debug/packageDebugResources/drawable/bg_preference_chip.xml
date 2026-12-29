@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected state: glowing purple pill -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#7C3AED" />
+            <stroke
+                android:width="1.2dp"
+                android:color="#EC4899" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    <!-- Default unselected state -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#191F38" />
+            <stroke
+                android:width="1dp"
+                android:color="#2C3558" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+</selector>

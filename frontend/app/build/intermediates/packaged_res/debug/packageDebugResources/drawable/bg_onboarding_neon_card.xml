@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Outer neon gradient border matching Figma: purple (#7C3AED) -> magenta (#EC4899) -> warm amber (#F59E0B) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="22dp" />
+            <gradient
+                android:angle="315"
+                android:centerColor="#EC4899"
+                android:endColor="#F59E0B"
+                android:startColor="#7C3AED"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Inner dark indigo card fill inset to reveal crisp 1.5dp gradient stroke -->
+    <item
+        android:bottom="1.5dp"
+        android:left="1.5dp"
+        android:right="1.5dp"
+        android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="20.5dp" />
+            <gradient
+                android:angle="270"
+                android:endColor="#0D1020"
+                android:startColor="#16142A"
+                android:type="linear" />
+        </shape>
+    </item>
+
+</layer-list>

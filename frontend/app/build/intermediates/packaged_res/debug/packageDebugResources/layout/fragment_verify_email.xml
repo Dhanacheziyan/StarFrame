@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sf_bg_midnight"
+    android:fillViewport="true"
+    tools:context=".VerifyEmailFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="32dp">
+
+        <!-- Centered StarFrame Logo at Top -->
+        <ImageView
+            android:id="@+id/ivVerifyLogo"
+            android:layout_width="112dp"
+            android:layout_height="112dp"
+            android:contentDescription="@string/splash_logo_desc"
+            android:scaleType="fitCenter"
+            android:src="@drawable/starframe_logo"
+            app:layout_constraintBottom_toTopOf="@id/cardVerify"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <!-- Centered Neon-Bordered Dark Card (#121629, #7C3AED -> #EC4899 gradient stroke) -->
+        <LinearLayout
+            android:id="@+id/cardVerify"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_onboarding_neon_card"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="22dp"
+            android:paddingVertical="28dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ivVerifyLogo">
+
+            <TextView
+                android:id="@+id/tvVerifyTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:gravity="center"
+                android:text="@string/verify_title"
+                android:textColor="@color/sf_white"
+                android:textSize="24sp" />
+
+            <TextView
+                android:id="@+id/tvVerifySubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:text="Enter the 6-digit verification code sent to your email."
+                android:textColor="@color/sf_text_gray"
+                android:textSize="13.5sp" />
+
+            <!-- Optional registered email badge -->
+            <TextView
+                android:id="@+id/tvRegisteredEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:textColor="@color/sf_cyan_link"
+                android:textSize="13.5sp"
+                android:visibility="gone"
+                tools:text="user@starframe.app"
+                tools:visibility="visible" />
+
+            <!-- Live 6-Digit Verification Code Input -->
+            <EditText
+                android:id="@+id/etVerifyOtp"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_login_input"
+                android:gravity="center"
+                android:hint="Enter 6-digit OTP"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:letterSpacing="0.25"
+                android:maxLength="6"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/sf_white"
+                android:textColorHint="@color/sf_text_gray"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/tvVerifyStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:textColor="@color/sf_cyan_link"
+                android:textSize="12.5sp"
+                android:visibility="gone"
+                tools:text="Sending OTP..." />
+
+            <!-- Full-Width Crimson Verify Button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnVerifyNow"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_crimson_pill"
+                android:fontFamily="sans-serif-bold"
+                android:stateListAnimator="@null"
+                android:text="Verify &amp; Continue"
+                android:textAllCaps="false"
+                android:textColor="@color/sf_white"
+                android:textSize="15.5sp" />
+
+            <!-- Live 30s Countdown Timer / Clickable Resend Link -->
+            <TextView
+                android:id="@+id/tvResendTimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="false"
+                android:enabled="false"
+                android:focusable="false"
+                android:fontFamily="sans-serif-medium"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:textColor="@color/sf_text_gray"
+                android:textSize="13.5sp"
+                tools:text="Resend in 25s" />
+
+            <!-- Back to Login -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnGoToLogin"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_royal_blue"
+                android:fontFamily="sans-serif-medium"
+                android:stateListAnimator="@null"
+                android:text="@string/verify_go_to_login"
+                android:textAllCaps="false"
+                android:textColor="@color/sf_white"
+                android:textSize="14.5sp" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

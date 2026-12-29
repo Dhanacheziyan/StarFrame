@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StarFrame — Start a Cinema Journey</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <!-- Auth Overlay (Shown when logged out; zero nav bar on Auth!) -->
+  <div id="authScreen" class="auth-screen">
+    <div class="auth-card">
+      <img src="/starframe_logo.png" alt="StarFrame" class="auth-logo-img" />
+      <h1 class="auth-brand">STAR<span>FRAME</span></h1>
+      <p class="auth-subtitle">Start a Cinema Journey</p>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth="login">Login</button>
+        <button class="auth-tab" data-auth="signup">Create Account</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="formLogin" class="auth-form">
+        <label>Email Address</label>
+        <input type="email" id="loginEmail" placeholder="you@gmail.com" required />
+        <label>Password</label>
+        <input type="password" id="loginPassword" placeholder="Enter your password" minlength="6" required />
+        <div style="text-align:right;margin:-4px 0 10px;">
+          <button type="button" id="btnForgotPasswordLink" style="background:none;border:none;color:#60A5FA;font-size:12.5px;font-weight:600;cursor:pointer;padding:0;">Forgot Password?</button>
+        </div>
+        <button type="submit" class="btn-primary full">Login</button>
+        <p class="auth-hint" id="loginStatus"></p>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="formSignup" class="auth-form hidden">
+        <label>Full Name</label>
+        <input type="text" id="signupName" placeholder="Your full name" required />
+        <label>Email Address</label>
+        <input type="email" id="signupEmail" placeholder="you@gmail.com" required />
+        <label>Password</label>
+        <input type="password" id="signupPassword" placeholder="Min 6 characters" minlength="6" required />
+        <button type="submit" class="btn-crimson full">Create Account &amp; Send OTP</button>
+        <p class="auth-hint" id="signupStatus"></p>
+      </form>
+
+      <!-- Live 6-Digit Email OTP Verification / Forgot Password Form -->
+      <form id="formOtp" class="auth-form hidden">
+        <label>Registered Email</label>
+        <input type="email" id="otpEmail" placeholder="you@gmail.com" required />
+        <button type="button" id="btnSendOtp" class="btn-primary full">Send 6-Digit OTP</button>
+        <div id="otpVerifyBox" class="hidden" style="margin-top:12px;">
+          <label>6-Digit OTP from Inbox</label>
+          <input type="text" id="otpCode" maxlength="6" placeholder="123456" />
+          <label>New Password (optional)</label>
+          <input type="password" id="otpNewPassword" placeholder="Leave blank to keep current" />
+          <button type="submit" class="btn-crimson full" style="margin-top:10px;">Verify OTP &amp; Login</button>
+        </div>
+        <p class="auth-hint" id="otpStatus"></p>
+        <div style="text-align:center;margin-top:10px;">
+          <button type="button" id="btnBackToLogin" style="background:none;border:none;color:#60A5FA;font-size:12.5px;font-weight:600;cursor:pointer;padding:0;">← Back to Login</button>
+        </div>
+      </form>
+
+      <!-- Real Google Sign-In (shares StarFrame Firebase Web OAuth Client ID) -->
+      <div id="googleAuthSection" style="margin-top:14px;">
+        <div style="display:flex;align-items:center;gap:10px;margin:10px 0 12px;opacity:.65;font-size:11.5px;letter-spacing:.08em;">
+          <span style="flex:1;height:1px;background:rgba(255,255,255,.22);"></span>
+          <span>OR</span>
+          <span style="flex:1;height:1px;background:rgba(255,255,255,.22);"></span>
+        </div>
+        <div id="googleSignInBtn" style="display:flex;justify-content:center;min-height:42px;"></div>
+        <p class="auth-hint" id="googleStatus"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Web App Shell (Shown ONLY after login) -->
+  <div id="appShell" class="app-shell hidden">
+    <!-- Full Desktop Website Top Navbar (Single Clean Bar) -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand" data-go="home" style="cursor:pointer;">
+          <img src="/starframe_logo.png" alt="StarFrame" class="topbar-logo" />
+          <span>STAR<span class="brand-thin">FRAME</span></span>
+        </div>
+        <nav class="desktop-nav" id="desktopNav">
+          <button class="dnav-btn active" data-view="home">Home</button>
+          <button class="dnav-btn" data-view="talents">My Talents</button>
+          <button class="dnav-btn" data-view="learn">Learn</button>
+          <button class="dnav-btn" data-view="professionals">Find Professionals</button>
+          <button class="dnav-btn" data-view="auditions">Auditions</button>
+          <button class="dnav-btn dnav-ai" data-view="cineai">✦ CineAI</button>
+        </nav>
+        <div class="topbar-actions">
+          <button id="btnTopBell" class="icon-pill" title="Notifications">🔔</button>
+          <button id="btnThemeToggle" class="icon-pill" title="Toggle Dark / Light Mode">🌙</button>
+          <button id="btnOpenSettings" class="icon-pill" title="Settings">⚙️</button>
+          <button id="btnHeaderProfile" class="avatar-pill" data-go="profile" title="Account Profile">SF</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main View Container -->
+    <main class="container">
+      <!-- HOME (True Wide Desktop Website Layout — Same StarFrame Palette) -->
+      <section id="view-home" class="view active">
+        <div class="home-grid">
+          <!-- Left Main Column -->
+          <div class="home-main">
+            <div class="hero-card hero-showcase" id="webHeroBanner">
+              <div class="hero-scrim"></div>
+              <div class="hero-content">
+                <span id="heroBadge" class="badge-crimson">CINEAI</span>
+                <h1 id="heroTitle">Smart Film Copilot</h1>
+                <p id="heroSubtitle">Generate scene shot-lists, ask anything about filmmaking, and get tailored crew recommendations.</p>
+                <div class="hero-dots" id="webHeroDots"></div>
+              </div>
+            </div>
+
+            <div class="home-subgrid">
+              <div class="audition-hero-card" id="webAuditionBanner" style="margin-top:0;" data-go="auditions">
+                <div class="audition-scrim"></div>
+                <div class="audition-hero-body">
+                  <div>
+                    <h2>Live Auditions &amp; Alerts</h2>
+                    <p>Browse casting calls or promote your audition to all users</p>
+                  </div>
+                  <span class="btn-primary">Open ›</span>
+                </div>
+              </div>
+
+              <div class="card learn-card-bg" style="background-image:url('/img/onboard2.png');" data-go="learn">
+                <div class="audition-scrim"></div>
+                <div class="audition-hero-body">
+                  <div>
+                    <span class="badge-crimson" style="margin-bottom:8px;display:inline-block;">CONTINUE LEARNING</span>
+                    <h2>Direction</h2>
+                    <p>Blocking and Staging Actors</p>
+                    <div class="resume-bar" style="margin-top:10px;width:220px;max-width:100%;"><div class="resume-fill" style="width:48%;"></div></div>
+                  </div>
+                  <span class="btn-primary">Resume ›</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Sidebar Column -->
+          <aside class="home-side">
+            <div class="card side-post-card">
+              <div class="action-badge">+</div>
+              <h3 style="margin-top:10px;">Post an Audition</h3>
+              <p style="color:var(--muted);font-size:13px;margin:4px 0 14px;">Broadcast casting calls directly to all StarFrame filmmakers on web &amp; mobile.</p>
+              <button id="btnHomePostAudition" class="btn-crimson full" style="margin-top:0;">+ Post Casting Call</button>
+            </div>
+
+            <div class="card" style="padding:18px;">
+              <div class="section-header" style="margin-bottom:12px;">
+                <h3 style="font-size:15.5px;">Follow Requests</h3>
+                <button class="text-link" data-go="professionals">View All ›</button>
+              </div>
+              <div id="followRequestsRow" class="requests-vertical"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- MY TALENTS (Split-Screen Desktop Portfolio: Left Uploads | Right Big Profile Card) -->
+      <section id="view-talents" class="view">
+        <div class="talents-split">
+          <!-- Left Side: Tabs + Uploads Grid -->
+          <div class="talents-content-col">
+            <div class="talents-tabs-bar" style="margin-top:0;">
+              <button class="chip active" data-talent-filter="ALL">All Works</button>
+              <button class="chip" data-talent-filter="VIDEO">Videos</button>
+              <button class="chip" data-talent-filter="IMAGES">Images</button>
+            </div>
+            <div id="talentsGrid" class="talents-grid"></div>
+          </div>
+
+          <!-- Right Side: Sticky Big Creator Profile Card -->
+          <aside class="talents-hero-card talents-side-card">
+            <div class="talents-cover" id="talentsCoverBanner">
+              <div class="talents-cover-scrim"></div>
+            </div>
+            <div class="talents-side-body">
+              <div id="talentsAvatar" class="talents-avatar">SF</div>
+              <h2 id="talentsName" style="margin-top:12px;">Creator</h2>
+              <p class="role-tag">Filmmaker · StarFrame Member</p>
+              <div class="talents-stats side-stats">
+                <div><strong id="talentsCountStat">0</strong><span>Works</span></div>
+                <div><strong>50</strong><span>Free Limit</span></div>
+                <div><strong>Public</strong><span>Followers</span></div>
+              </div>
+              <div class="talents-actions side-actions">
+                <button id="btnAddWorkModal" class="btn-crimson full" style="margin-top:0;">+ Upload Work</button>
+                <button id="btnCopyMyLink" class="btn-outline full" style="margin-top:8px;">Copy Profile Link</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- FIND PROFESSIONALS (Left Directory | Right Big Sticky Discover Card) -->
+      <section id="view-professionals" class="view">
+        <div class="pros-split">
+          <!-- Left Side: Chips + CineAI Picks + All Professionals -->
+          <div class="pros-left-col">
+            <div class="talents-tabs-bar" style="margin-top:0;">
+              <button class="chip active" data-pro-filter="All">All Roles</button>
+              <button class="chip" data-pro-filter="Directors">Directors</button>
+              <button class="chip" data-pro-filter="Actors">Actors</button>
+              <button class="chip" data-pro-filter="DOPs">DOPs</button>
+            </div>
+
+            <div class="section-header" style="margin-top:6px;">
+              <h2 class="section-title" style="margin:0;">✦ CineAI Picks</h2>
+              <span class="badge-soft">TOP VERIFIED</span>
+            </div>
+            <div id="prosPicks" class="pros-picks-grid"></div>
+
+            <h2 class="section-title" style="margin-top:26px;">All Professionals</h2>
+            <div id="prosList" class="pros-dir-grid"></div>
+          </div>
+
+          <!-- Right Side: Big Sticky Discover Talent Card -->
+          <aside class="pros-hero-banner pros-side-banner">
+            <span class="badge-crimson">DISCOVER TALENT</span>
+            <h1>Find Verified Filmmakers</h1>
+            <p>Connect with Directors, DOPs, Actors &amp; Editors ranked by real followers, likes, and verified accounts.</p>
+            <div class="pros-search-wrap" style="margin-top:22px;">
+              <span>🔍</span>
+              <input type="text" id="searchPros" placeholder="Search Directors, Actors, DOPs..." />
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- AUDITIONS -->
+      <section id="view-auditions" class="view">
+        <div class="section-header">
+          <h2 class="section-title" style="margin:0;">Auditions &amp; Alerts</h2>
+          <button id="btnAuditionsPost" class="btn-crimson">+ Post Audition</button>
+        </div>
+        <div id="auditionsList" class="stack"></div>
+      </section>
+
+      <!-- CINEAI (Pro Desktop Copilot Design matching StarFrame Theme) -->
+      <section id="view-cineai" class="view">
+        <div class="cineai-layout">
+          <aside class="cineai-sidebar card">
+            <div class="cineai-side-brand">
+              <span class="ai-spark-badge">✦</span>
+              <div>
+                <strong>CineAI</strong>
+                <small>Smart Film Copilot</small>
+              </div>
+            </div>
+            <button id="btnNewChat" class="btn-crimson full" style="margin-top:0;">+ New Chat</button>
+            <div class="sidebar-label" style="margin-top:6px;">Chat History</div>
+            <div id="cineAiSessions" class="session-list"></div>
+          </aside>
+
+          <div class="cineai-main card">
+            <div class="cineai-topbar">
+              <div>
+                <h3>✦ CineAI Studio Copilot</h3>
+                <p>Ask anything about filmmaking, scripts, framing, lighting, crew, or auditions.</p>
+              </div>
+              <span class="badge-soft" style="background:rgba(255,255,255,0.16);color:#fff;">LIVE</span>
+            </div>
+
+            <div class="cineai-messages" id="cineAiMessages"></div>
+
+            <div id="cineAiAttachPreview" class="cineai-attach-preview hidden">
+              <span id="cineAiAttachName">Attached file</span>
+              <button type="button" id="btnRemoveCineAiAttach" class="session-del">×</button>
+            </div>
+
+            <form id="cineAiForm" class="cineai-input-bar">
+              <input type="file" id="cineAiFile" accept="image/*,video/*" class="hidden" />
+              <button type="button" id="btnCineAiAttach" class="btn-outline" style="padding:10px 14px;" title="Attach Image or Video">📎</button>
+              <input type="text" id="cineAiInput" placeholder="Ask CineAI or attach an image/video to analyze..." />
+              <button type="submit" class="btn-crimson">Send ✦</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- LEARN & PRACTICE (Sleek Desktop Website Design) -->
+      <section id="view-learn" class="view">
+        <div class="learn-hero-banner">
+          <div>
+            <span class="badge-crimson">STARFRAME ACADEMY</span>
+            <h1>Learn &amp; Practice Filmmaking</h1>
+            <p>Hands-on shot-list breakdowns, lighting &amp; framing critique, and free editing studio — powered by live CineAI feedback.</p>
+          </div>
+        </div>
+
+        <div class="learn-grid">
+          <div class="learn-card-bg learn-tall" style="background-image:url('/img/onboard1.jpg');">
+            <div class="audition-scrim"></div>
+            <div class="learn-card-content">
+              <span class="badge-crimson">SHOT-LISTS</span>
+              <h2>Direction</h2>
+              <p>Read 5-line scenes, build complete shot-lists with lenses &amp; camera movement, and get instant CineAI scoring.</p>
+              <button class="btn-primary" onclick="openPractice('Direction')">Start Practice ›</button>
+            </div>
+          </div>
+
+          <div class="learn-card-bg learn-tall" style="background-image:url('/img/onboard2.png');">
+            <div class="audition-scrim"></div>
+            <div class="learn-card-content">
+              <span class="badge-crimson">LIGHTING &amp; FRAMING</span>
+              <h2>Cinematography</h2>
+              <p>Upload 10–15s shots with your camera, lens, ISO &amp; lighting setup notes for tailored lighting critique.</p>
+              <button class="btn-primary" onclick="openPractice('Cinematography')">Start Practice ›</button>
+            </div>
+          </div>
+
+          <div class="learn-card-bg learn-tall" style="background-image:url('/img/onboard3.jpeg');">
+            <div class="audition-scrim"></div>
+            <div class="learn-card-content">
+              <span class="badge-crimson" style="background:#2b4fd8;">FREE STUDIO</span>
+              <h2>Editing</h2>
+              <p>Multi-track timeline, speed curves, filters, Chroma Key, Text-to-Speech &amp; Beat Sync — 100% free.</p>
+              <button class="btn-crimson" data-go="talents">Open Studio ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header" style="margin-top:30px;">
+          <h2 class="section-title" style="margin:0;">Peer Teach &amp; Share</h2>
+          <span class="badge-soft">COMING SOON</span>
+        </div>
+        <div class="grid-2" style="gap:16px;">
+          <div class="card">
+            <span style="color:var(--blue);font-size:11px;font-weight:800;">DIRECTION · ARJUN K.</span>
+            <h3 style="margin:6px 0;">Staging Tension with Silence</h3>
+            <p style="color:var(--muted);font-size:13.5px;line-height:1.5;">Hold 2 seconds on the listener's reaction before cutting back to dialogue to instantly build dramatic weight.</p>
+          </div>
+          <div class="card">
+            <span style="color:var(--blue);font-size:11px;font-weight:800;">CINEMATOGRAPHY · MEERA S.</span>
+            <h3 style="margin:6px 0;">Negative Fill on Daylight Interiors</h3>
+            <p style="color:var(--muted);font-size:13.5px;line-height:1.5;">Place black floppy flags opposite the main window to carve cinematic shadow contrast without extra lamps.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SETTINGS (Pro Desktop 2-Column Settings Design) -->
+      <section id="view-settings" class="view">
+        <div class="notif-hero-banner" style="margin-bottom:22px;">
+          <div>
+            <span class="badge-crimson">PREFERENCES</span>
+            <h1>Settings</h1>
+            <p>Manage your account, privacy, subscription plan, appearance, and support.</p>
+          </div>
+          <span id="settingsActivePlanBadge" class="btn-ghost" data-go="subscription">Free Creator · 50 Uploads</span>
+        </div>
+
+        <div class="settings-grid">
+          <div class="stack" style="gap:16px;">
+            <div class="card" style="padding:10px 22px;">
+              <div class="settings-group-label">ACCOUNT</div>
+              <div class="settings-row" data-go="profile">
+                <div class="srow-left"><span class="srow-icon">👤</span><div><strong>Account Profile</strong><small>Name, mobile number, bio</small></div></div>
+                <span class="srow-arrow">›</span>
+              </div>
+              <div class="settings-row" data-go="privacy">
+                <div class="srow-left"><span class="srow-icon">🔒</span><div><strong>Privacy &amp; Security</strong><small>Control who can view your works</small></div></div>
+                <span class="srow-arrow">›</span>
+              </div>
+              <div class="settings-row" data-go="subscription" style="border-bottom:none;">
+                <div class="srow-left"><span class="srow-icon">⭐</span><div><strong>StarFrame Subscription</strong><small>Upgrade for 50+ uploads via UPI</small></div></div>
+                <span class="srow-arrow">›</span>
+              </div>
+            </div>
+
+            <div class="card" style="padding:10px 22px;">
+              <div class="settings-group-label">APP PREFERENCES</div>
+              <div class="settings-row">
+                <div class="srow-left"><span class="srow-icon">🔔</span><div><strong>Push Notifications</strong><small>Auditions, follow requests &amp; alerts</small></div></div>
+                <label class="switch"><input type="checkbox" id="webSwitchNotif" checked /><span class="slider"></span></label>
+              </div>
+              <div class="settings-row" style="border-bottom:none;">
+                <div class="srow-left"><span class="srow-icon">🌙</span><div><strong>Dark Mode</strong><small>Switch between Dark &amp; Light cinema theme</small></div></div>
+                <label class="switch"><input type="checkbox" id="webSwitchDark" /><span class="slider"></span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack" style="gap:16px;">
+            <div class="card" style="padding:10px 22px;">
+              <div class="settings-group-label">SUPPORT &amp; LEGAL</div>
+              <div class="settings-row" id="toggleHelpCenter">
+                <div class="srow-left"><span class="srow-icon">❓</span><div><strong>Help Center</strong><small>Quick guides &amp; common questions</small></div></div>
+                <span class="srow-arrow">▾</span>
+              </div>
+              <div id="helpCenterBody" class="hidden" style="color:var(--muted);font-size:13px;line-height:1.65;padding:12px 4px;border-bottom:1px solid var(--border);">
+                • Post an Audition: Home → Post an Audition (+ Post).<br/>
+                • Upload Your Work: My Talents → + Upload Work (50 free uploads).<br/>
+                • Weekly History: Practice entries auto-clear after 7 days.<br/>
+                • Support Email: <strong>supportstarframe@gmail.com</strong>
+              </div>
+              <div class="settings-row" data-go="about">
+                <div class="srow-left"><span class="srow-icon">ℹ️</span><div><strong>About StarFrame</strong><small>Mission, Privacy Policy &amp; Terms</small></div></div>
+                <span class="srow-arrow">›</span>
+              </div>
+              <a href="mailto:supportstarframe@gmail.com" class="settings-row" style="border-bottom:none;text-decoration:none;color:var(--text);">
+                <div class="srow-left"><span class="srow-icon">✉️</span><div><strong>Contact Support</strong><small>supportstarframe@gmail.com</small></div></div>
+                <span class="srow-arrow">›</span>
+              </a>
+            </div>
+
+            <div class="card" style="text-align:center;padding:22px;">
+              <p style="color:var(--muted);font-size:13px;margin-bottom:12px;">Signed in on StarFrame Web · Version 1.0.0</p>
+              <button class="btn-danger full" id="btnSettingsLogout" style="margin-top:0;">Logout Account</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRIVACY & SECURITY (Dedicated Real Controls Page) -->
+      <section id="view-privacy" class="view">
+        <div class="notif-hero-banner" style="margin-bottom:22px;">
+          <div>
+            <span class="badge-crimson">SECURITY &amp; PRIVACY</span>
+            <h1>Privacy &amp; Security</h1>
+            <p>Control account visibility, password security, email verification, and your StarFrame data.</p>
+          </div>
+          <button class="btn-ghost" data-go="settings">‹ Settings</button>
+        </div>
+
+        <div class="settings-grid">
+          <div class="card" style="padding:10px 22px;">
+            <div class="settings-group-label">VISIBILITY</div>
+            <div class="settings-row">
+              <div class="srow-left"><span class="srow-icon">🔒</span><div><strong>Private Account</strong><small>Only approved followers can see your videos &amp; images</small></div></div>
+              <label class="switch"><input type="checkbox" id="privacyPagePrivateToggle" /><span class="slider"></span></label>
+            </div>
+            <div class="settings-row" style="border-bottom:none;">
+              <div class="srow-left"><span class="srow-icon">✅</span><div><strong>Email Verification</strong><small>6-digit OTP verification active</small></div></div>
+              <span class="badge-soft" style="background:#dcfce7;color:#15803d;">VERIFIED ✔</span>
+            </div>
+          </div>
+
+          <div class="card" style="padding:10px 22px;">
+            <div class="settings-group-label">ACCOUNT SECURITY</div>
+            <div class="settings-row" id="btnPrivacyResetPass">
+              <div class="srow-left"><span class="srow-icon">🔑</span><div><strong>Change Password via Email OTP</strong><small>Verify with your email to set a new password</small></div></div>
+              <span class="srow-arrow">›</span>
+            </div>
+            <div class="settings-row" id="btnPrivacyExportData">
+              <div class="srow-left"><span class="srow-icon">⬇️</span><div><strong>Download My Data</strong><small>Export your profile &amp; uploads as JSON</small></div></div>
+              <span class="srow-arrow">›</span>
+            </div>
+            <div class="settings-row" id="btnPrivacyDeleteAccount" style="border-bottom:none;">
+              <div class="srow-left"><span class="srow-icon">🗑️</span><div><strong style="color:var(--crimson);">Delete Account</strong><small>Permanently clear your data from this browser</small></div></div>
+              <span class="srow-arrow">›</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUBSCRIPTION PLANS (Sleek 5-Plan Creator Pricing + Direct UPI) -->
+      <section id="view-subscription" class="view">
+        <div class="notif-hero-banner" style="margin-bottom:22px;">
+          <div>
+            <span class="badge-crimson">CREATOR PLANS</span>
+            <h1>StarFrame Subscription</h1>
+            <p>Upload up to 50 videos &amp; works for free. Upgrade anytime via UPI for higher limits &amp; priority visibility.</p>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+            <span id="subUsagePill" class="btn-ghost">Free Creator · 0 / 50 uploads used</span>
+            <button class="btn-ghost" data-go="settings">‹ Settings</button>
+          </div>
+        </div>
+        <div id="subPlansGrid" class="plans-grid"></div>
+      </section>
+
+      <!-- PRACTICE ASSIGNMENT (Direction / Cinematography + Live CineAI Review + 7-Day History) -->
+      <section id="view-practice" class="view">
+        <div class="section-header">
+          <h2 id="practiceHeading" class="section-title" style="margin:0;">Direction Assignment</h2>
+          <button class="btn-outline" data-go="learn">‹ Back</button>
+        </div>
+        <div class="card">
+          <label style="font-size:11px;font-weight:800;color:var(--crimson);">ENTER YOUR SHOT-LIST / GEAR &amp; LIGHTING SETUP</label>
+          <textarea id="practiceInput" rows="5" style="width:100%;margin-top:8px;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);" placeholder="Shot 1 | WS | Eye-level | Static&#10;Shot 2 | MS | Low Angle | Dolly In&#10;Camera: 35mm T1.5 · 45° soft key light"></textarea>
+          <button id="btnSubmitPractice" class="btn-primary full">Submit for Live CineAI Feedback</button>
+          <div id="practiceFeedbackBox" class="lock-box hidden" style="text-align:left;color:var(--text);white-space:pre-wrap;"></div>
+        </div>
+        <h3 class="section-title">7-Day Practice History</h3>
+        <div id="practiceHistoryList" class="stack"></div>
+      </section>
+
+      <!-- NOTIFICATIONS (Dedicated Pro Activity Feed) -->
+      <section id="view-notifications" class="view">
+        <div class="notif-hero-banner">
+          <div>
+            <span class="badge-crimson">LIVE ALERTS</span>
+            <h1>Notifications</h1>
+            <p>Stay updated on new casting calls, follow requests, and audition application statuses.</p>
+          </div>
+          <button id="btnMarkAllRead" class="btn-ghost">Mark all read</button>
+        </div>
+
+        <div class="talents-tabs-bar" style="margin-top:20px;">
+          <button class="chip active" data-notif-filter="ALL">All</button>
+          <button class="chip" data-notif-filter="AUDITION">Auditions</button>
+          <button class="chip" data-notif-filter="FOLLOW">Follows</button>
+          <button class="chip" data-notif-filter="APPLICATION">Applications</button>
+        </div>
+
+        <div id="notificationsList" class="stack" style="max-width:860px;margin:0 auto;"></div>
+      </section>
+
+      <!-- PROFILE SETTINGS (Pro Account Editor + Live Photo Upload + Private Toggle) -->
+      <section id="view-profile" class="view">
+        <div class="notif-hero-banner" style="margin-bottom:22px;">
+          <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+            <div class="profile-upload-wrap" id="btnWebUploadAvatar" title="Click to change profile photo">
+              <div id="profilePageAvatar" class="talents-avatar" style="margin-top:0;width:82px;height:82px;font-size:28px;">SF</div>
+              <span class="avatar-edit-dot">✎</span>
+            </div>
+            <input type="file" id="webAvatarInput" accept="image/*" class="hidden" />
+            <div>
+              <span class="badge-crimson">ACCOUNT PROFILE</span>
+              <h1>Profile Settings</h1>
+              <p>Click your avatar to update your photo across StarFrame.</p>
+            </div>
+          </div>
+          <button class="btn-ghost" data-go="settings">‹ Settings</button>
+        </div>
+
+        <div class="card" style="max-width:780px;margin:0 auto;padding:28px;">
+          <form id="formProfile">
+            <div class="settings-grid">
+              <div>
+                <label class="flabel">Full Name</label>
+                <input type="text" id="profName" class="finput" />
+              </div>
+              <div>
+                <label class="flabel">Mobile / WhatsApp</label>
+                <input type="text" id="profMobile" class="finput" placeholder="+91 00000 00000" />
+              </div>
+            </div>
+            <label class="flabel">Email Address (Verified)</label>
+            <input type="email" id="profEmail" class="finput" readonly style="opacity:.75;" />
+
+            <div class="settings-row" style="margin:14px 0;padding:14px 16px;border:1px solid var(--border);border-radius:14px;">
+              <div class="srow-left">
+                <span class="srow-icon">🔒</span>
+                <div><strong>Private Account</strong><small>Only approved followers can view your videos &amp; images</small></div>
+              </div>
+              <label class="switch"><input type="checkbox" id="profPrivateToggle" /><span class="slider"></span></label>
+            </div>
+
+            <label class="flabel">Bio</label>
+            <textarea id="profBio" class="finput" rows="3" placeholder="Director | Cinematographer | Actor"></textarea>
+
+            <div class="btn-row" style="justify-content:flex-end;margin-top:20px;">
+              <button type="button" id="btnLogout" class="btn-danger">Logout</button>
+              <button type="submit" class="btn-primary">Save Changes</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ABOUT, PRIVACY, TERMS & SUPPORT (Play Store & Web Production Ready) -->
+      <section id="view-about" class="view">
+        <div class="notif-hero-banner" style="margin-bottom:22px;">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <img src="/starframe_logo.png" alt="StarFrame" style="width:68px;height:68px;object-fit:contain;" />
+            <div>
+              <span class="badge-crimson">VERSION 1.0.0</span>
+              <h1>About StarFrame</h1>
+              <p>Start a Cinema Journey · Unified Web &amp; Android Ecosystem</p>
+            </div>
+          </div>
+          <button class="btn-ghost" data-go="settings">‹ Settings</button>
+        </div>
+
+        <div class="settings-grid" style="margin-bottom:20px;">
+          <div class="card">
+            <span class="badge-soft">OUR MISSION</span>
+            <h3 style="margin:10px 0 8px;">Empowering Filmmakers</h3>
+            <p style="color:var(--text-sec);line-height:1.65;font-size:14px;">
+              StarFrame connects aspiring and professional filmmakers — Directors, Producers, DOPs, Editors, and Actors — to learn, create, showcase original works, and discover real auditions across Web and Android.
+            </p>
+          </div>
+          <div class="card">
+            <span class="badge-soft">WHAT'S INSIDE</span>
+            <h3 style="margin:10px 0 8px;">Everything You Need</h3>
+            <p style="color:var(--text-sec);line-height:1.75;font-size:13.5px;">
+              • Find Verified Professionals &amp; Follow Requests<br/>
+              • Live Auditions, Apply Form &amp; Applicant Shortlisting<br/>
+              • CineAI Smart Film Copilot with Image &amp; Video Analysis<br/>
+              • My Talents Portfolio &amp; Shareable Web Links
+            </p>
+          </div>
+        </div>
+
+        <div class="card" style="padding:10px 22px;">
+          <div class="settings-row" onclick="document.getElementById('webPrivacyBody').classList.toggle('hidden')">
+            <div class="srow-left"><span class="srow-icon">🛡️</span><div><strong>Privacy Policy</strong><small>How we collect, protect &amp; use your data</small></div></div>
+            <span class="srow-arrow">▾</span>
+          </div>
+          <p id="webPrivacyBody" class="hidden" style="color:var(--muted);font-size:13.5px;line-height:1.65;padding:12px 4px;border-bottom:1px solid var(--border);">
+            We collect only the details you provide (name, email, optional mobile number, bio, and original media uploads) strictly to power your StarFrame profile, auditions, CineAI assistance, and notifications. Passwords are stored securely hashed and never shared with third parties.
+          </p>
+
+          <div class="settings-row" onclick="document.getElementById('webTermsBody').classList.toggle('hidden')">
+            <div class="srow-left"><span class="srow-icon">📜</span><div><strong>Terms &amp; Conditions</strong><small>Platform rules &amp; community guidelines</small></div></div>
+            <span class="srow-arrow">▾</span>
+          </div>
+          <p id="webTermsBody" class="hidden" style="color:var(--muted);font-size:13.5px;line-height:1.65;padding:12px 4px;border-bottom:1px solid var(--border);">
+            Upload only original content you own or have permission to share. Auditions and casting notices must be genuine and respectful. Spam, harassment, or fake accounts will be removed.
+          </p>
+
+          <a href="mailto:supportstarframe@gmail.com" class="settings-row" style="border-bottom:none;text-decoration:none;color:var(--text);">
+            <div class="srow-left"><span class="srow-icon">✉️</span><div><strong>Contact Support</strong><small>supportstarframe@gmail.com</small></div></div>
+            <span class="srow-arrow">›</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Desktop Website Footer -->
+    <footer class="web-footer">
+      <div class="web-footer-inner">
+        <span>© 2026 <strong>StarFrame</strong> · Start a Cinema Journey</span>
+        <div class="footer-links">
+          <button data-go="about">About &amp; Legal</button>
+          <button data-go="subscription">Plans</button>
+          <a href="mailto:supportstarframe@gmail.com">supportstarframe@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile-Only Floating Nav (Automatically Hidden on Desktop!) -->
+    <button id="fabCineAi" class="fab-cineai mobile-only" title="CineAI">✦</button>
+    <nav class="bottom-nav-pill mobile-only" id="bottomNavPill">
+      <button class="bnav-btn active" data-view="home" title="Home">🏠</button>
+      <button class="bnav-btn" data-view="talents" title="My Talents">★</button>
+      <button class="bnav-btn" data-view="learn" title="Learn">🎓</button>
+      <button class="bnav-btn" data-view="professionals" title="Find Professionals">🔍</button>
+      <button class="bnav-btn" data-view="profile" title="Profile">👤</button>
+    </nav>
+  </div>
+
+  <!-- Post Audition Modal -->
+  <div id="modalPostAudition" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Post an Audition</h3>
+        <button class="modal-close" data-close="modalPostAudition">×</button>
+      </div>
+      <form id="formPostAudition" class="modal-body">
+        <label>Project / Film Title *</label>
+        <input type="text" id="audProject" required placeholder="e.g., Midnight Express" />
+        <label>Role / Crew Needed *</label>
+        <input type="text" id="audRole" required placeholder="e.g., Lead Actor, DOP" />
+        <label>City</label>
+        <input type="text" id="audCity" placeholder="Chennai" />
+        <label>Date &amp; Time</label>
+        <input type="text" id="audDate" placeholder="Jan 28, 2027 · 10:00 AM" />
+        <label>Venue / Online Link</label>
+        <input type="text" id="audVenue" placeholder="Vadapalani Studio Hall B" />
+        <button type="submit" class="btn-crimson full">Broadcast Audition</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Apply Audition Modal -->
+  <div id="modalApply" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="applyModalTitle">Apply for Audition</h3>
+        <button class="modal-close" data-close="modalApply">×</button>
+      </div>
+      <form id="formApply" class="modal-body">
+        <label>Full Name *</label>
+        <input type="text" id="applyName" required />
+        <label>Phone / WhatsApp</label>
+        <input type="text" id="applyPhone" placeholder="+91 00000 00000" />
+        <label>Portfolio Link</label>
+        <input type="text" id="applyPortfolio" />
+        <label>Short Note</label>
+        <textarea id="applyNote" rows="3" placeholder="Experience & availability..."></textarea>
+        <button type="submit" class="btn-crimson full">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Upload Work Modal -->
+  <div id="modalUploadWork" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Upload Work</h3>
+        <button class="modal-close" data-close="modalUploadWork">×</button>
+      </div>
+      <form id="formUploadWork" class="modal-body">
+        <label>Category</label>
+        <select id="workCategory">
+          <option value="VIDEO">Video</option>
+          <option value="IMAGES">Image</option>
+        </select>
+        <label>Select Video or Image File *</label>
+        <input type="file" id="workFile" accept="video/*,image/*" required />
+        <label>Title *</label>
+        <input type="text" id="workTitle" required placeholder="Showreel 2026" />
+        <label>Description</label>
+        <textarea id="workDesc" rows="3" placeholder="Tell viewers about your work..."></textarea>
+        <button type="submit" class="btn-primary full">Publish to My Talents</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- User Profile Preview Modal (Instagram-style Private Lock / Unlock) -->
+  <div id="modalUserProfile" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="upName">Creator</h3>
+        <button class="modal-close" data-close="modalUserProfile">×</button>
+      </div>
+      <div class="modal-body center-col">
+        <div id="upAvatar" class="big-avatar">SF</div>
+        <p id="upRole" class="role-tag"></p>
+        <div class="stats-row">
+          <div><strong id="upWorks">4</strong><span>Works</span></div>
+          <div><strong id="upFollowers">1.2K</strong><span>Followers</span></div>
+          <div><strong id="upFollowing">240</strong><span>Following</span></div>
+        </div>
+        <button id="upFollowBtn" class="btn-primary full" style="margin-top:14px;">Follow</button>
+        <div id="upLockBox" class="lock-box">
+          <strong>🔒 This Profile is Private</strong>
+          <p id="upLockText">Send a follow request to view their videos and images.</p>
+        </div>
+        <div id="upWorksGrid" class="grid-2 hidden" style="margin-top:14px;width:100%;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Applicants Review Modal (Shortlist / Reject) -->
+  <div id="modalApplicants" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="applicantsModalTitle">Applicants</h3>
+        <button class="modal-close" data-close="modalApplicants">×</button>
+      </div>
+      <div id="applicantsModalBody" class="modal-body stack"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>

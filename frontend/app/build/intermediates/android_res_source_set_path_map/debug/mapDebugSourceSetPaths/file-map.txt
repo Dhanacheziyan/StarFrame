@@ -1,0 +1,9 @@
+com.starframe.app-pngs-0 C:\Users\Dhanacheziyan\AndroidStudioProjects\StarFrame\frontend\app\build\generated\res\pngs\debug
+com.starframe.app-res-1 C:\Users\Dhanacheziyan\AndroidStudioProjects\StarFrame\frontend\app\build\generated\res\processDebugGoogleServices
+com.starframe.app-updated_navigation_xml-2 C:\Users\Dhanacheziyan\AndroidStudioProjects\StarFrame\frontend\app\build\generated\updated_navigation_xml\debug
+com.starframe.app-packageDebugResources-3 C:\Users\Dhanacheziyan\AndroidStudioProjects\StarFrame\frontend\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.starframe.app-packageDebugResources-4 C:\Users\Dhanacheziyan\AndroidStudioProjects\StarFrame\frontend\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.starframe.app-debug-5 C:\Users\Dhanacheziyan\AndroidStudioProjects\StarFrame\frontend\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.starframe.app-debug-6 C:\Users\Dhanacheziyan\AndroidStudioProjects\StarFrame\frontend\app\src\debug\res
+com.starframe.app-main-7 C:\Users\Dhanacheziyan\AndroidStudioProjects\StarFrame\frontend\app\src\main\res
+gradleHome-0 C:\Users\Dhanacheziyan\.gradle

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StarFrame</string>
+    <string name="splash_tagline">CINEMA ECOSYSTEM</string>
+    <string name="splash_logo_desc">StarFrame gold and crimson emblem logo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_clapperboard_desc">Cinema clapperboard illustration</string>
+    <string name="onboarding_title">StarFrame</string>
+    <string name="onboarding_subtitle">Empower Your Cinematic Journey</string>
+    <string name="onboarding_description">Join a community of creative talents and\nmaster the art of filmmaking.</string>
+    <string name="onboarding_get_started">Get Started →</string>
+    <string name="onboarding_version">v1.0</string>
+
+    <!-- Preferences -->
+    <string name="pref_badge_desc">Selected role icon</string>
+    <string name="pref_title">Personalize StarFrame</string>
+    <string name="pref_subtitle">Choose your role, track, and city to tailor your feed.</string>
+    <string name="pref_label_role">SELECT ROLE</string>
+    <string name="pref_role_learner">Learner</string>
+    <string name="pref_role_creator">Creator</string>
+    <string name="pref_role_recruiter">Recruiter</string>
+    <string name="pref_label_track">PRIMARY TRACK</string>
+    <string name="pref_track_direction">Direction</string>
+    <string name="pref_track_cinematography">Cinematography</string>
+    <string name="pref_track_editing">Editing</string>
+    <string name="pref_label_city">CITY</string>
+    <string name="pref_city_hint">Enter your city (e.g., Chennai)</string>
+    <string name="pref_city_error">Please enter your city</string>
+    <string name="pref_confirm">Confirm my preferences</string>
+
+    <!-- Login -->
+    <string name="login_title">StarFrame</string>
+    <string name="login_subtitle">Welcome Back</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_toggle_password_desc">Toggle password visibility</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="login_new_user_prefix">New here? </string>
+    <string name="login_create_account">Create Account</string>
+    <string name="login_error_email">Please enter a valid email address</string>
+    <string name="login_error_password">Please enter your password (min 6 characters)</string>
+    <string name="login_forgot_message">Password reset link will be sent to your email.</string>
+    <string name="login_register_coming_soon">Sign up screen will be wired next.</string>
+
+    <!-- Create Account -->
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Join the StarFrame cinema ecosystem</string>
+    <string name="signup_full_name_hint">Full Name</string>
+    <string name="signup_email_hint">Email</string>
+    <string name="signup_password_hint">Password</string>
+    <string name="signup_confirm_password_hint">Confirm Password</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="signup_already_prefix">Already have an account? </string>
+    <string name="signup_login_link">Login</string>
+    <string name="signup_error_name">Please enter your full name</string>
+    <string name="signup_error_password_mismatch">Passwords do not match</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_subtitle">Enter your registered email to reset your password.</string>
+    <string name="forgot_email_hint">Email Address</string>
+    <string name="forgot_send_button">Send Reset Link</string>
+    <string name="forgot_back_to_login">Back to Login</string>
+    <string name="forgot_success_message">Reset link sent to %1$s. Please check your inbox.</string>
+
+    <!-- Verify Email -->
+    <string name="verify_title">Verify Your Email</string>
+    <string name="verify_subtitle">We have sent a verification link to your registered email address. Please verify to continue.</string>
+    <string name="verify_resend_countdown">Resend in %1$ds</string>
+    <string name="verify_resend_action">Resend Link</string>
+    <string name="verify_resend_toast">Verification link resent. Please check your inbox.</string>
+    <string name="verify_go_to_login">Go to Login</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hey %1$s!</string>
+    <string name="home_default_name">Creator</string>
+    <string name="home_meta_format">%1$s · %2$s</string>
+    <string name="home_notifications_desc">Notifications</string>
+    <string name="home_notifications_empty">No new notifications yet.</string>
+    <string name="home_ask_cineai">Ask CineAI Assistant</string>
+    <string name="home_section_crew">Recommended Crew in %1$s</string>
+    <string name="home_section_feed">Original Reels &amp; Shot-Lists</string>
+    <string name="home_follow">Follow</string>
+    <string name="home_following">Following</string>
+    <string name="home_hire">Hire</string>
+    <string name="home_hire_toast">Hire request sent to %1$s (%2$s)</string>
+    <string name="home_reel_original_badge">ORIGINAL UPLOAD</string>
+    <string name="home_reel_tap_to_play">Tap to play original reel</string>
+    <string name="home_reel_no_video">Shot-list preview · Original creator upload pending</string>
+
+    <!-- CineAI -->
+    <string name="cineai_title">CineAI Assistant</string>
+    <string name="cineai_subtitle">AI Film Copilot</string>
+    <string name="cineai_back_desc">Back</string>
+    <string name="cineai_send_desc">Send message</string>
+    <string name="cineai_mode_chat">AI Chat</string>
+    <string name="cineai_mode_shotlist">Scene-to-Shotlist</string>
+    <string name="cineai_hint_chat">Ask about lighting, blocking, scripts, or gear…</string>
+    <string name="cineai_hint_shotlist">Describe a scene to generate camera &amp; lighting setups…</string>
+    <string name="cineai_welcome_chat">Hey! I am CineAI. Ask me anything about cinematography, directing, editing, or pre-production.</string>
+    <string name="cineai_welcome_shotlist">Scene-to-Shotlist mode active! Paste a scene description and I will return a structured camera &amp; lighting setup.</string>
+
+    <!-- Learn & Practice -->
+    <string name="learn_title">Learn &amp; Practice</string>
+    <string name="learn_subtitle">Master craft through visual modules &amp; original assignments</string>
+    <string name="learn_module_direction">1. Direction</string>
+    <string name="learn_module_direction_desc">Script breakdown, staging &amp; actor blocking</string>
+    <string name="learn_module_cinema">2. Cinematography</string>
+    <string name="learn_module_cinema_desc">Lens framing, exposure &amp; 3-point lighting</string>
+    <string name="learn_module_editing">3. Editing</string>
+    <string name="learn_module_editing_desc">Rhythmic cuts, J/L audio bridges &amp; pacing</string>
+    <string name="learn_start_assignment">Start Practical Assignment</string>
+    <string name="learn_progress_format">%1$d%% complete</string>
+
+    <!-- Practice Submission -->
+    <string name="practice_back_desc">Back to Learn</string>
+    <string name="practice_script_label">5-LINE SAMPLE SCRIPT</string>
+    <string name="practice_script_body">INT. METRO PLATFORM — NIGHT\n1. RAVI checks his cracked watch. Trains roar past.\n2. He spots an envelope tucked under the bench.\n3. Footsteps echo behind him in the tunnel haze.\n4. Ravi pockets the envelope and vanishes up the stairs.</string>
+    <string name="practice_shot_num_hint">Shot #</string>
+    <string name="practice_shot_type_hint">Type (WS/MS/CU)</string>
+    <string name="practice_shot_angle_hint">Angle (Eye/Low)</string>
+    <string name="practice_shot_move_hint">Movement (Dolly)</string>
+    <string name="practice_add_shot">+ Add Shot</string>
+    <string name="practice_pick_video_cinema">Pick Original 10-sec Framing Clip</string>
+    <string name="practice_pick_video_editing">Pick Original 15-sec Cut</string>
+    <string name="practice_no_video_selected">No clip selected yet</string>
+    <string name="practice_tags_hint">Gear &amp; lighting tags (e.g., 35mm, 45° key light)</string>
+    <string name="practice_submit_cineai">Submit for CineAI Feedback</string>
+    <string name="practice_saved_portfolio">Saved to Weekly History (auto-clears after 7 days)</string>
+    <string name="practice_error_shot">Add at least one shot to your shot-list first</string>
+    <string name="practice_error_video">Please select your original video clip from device storage</string>
+
+    <!-- Jobs -->
+    <string name="jobs_title">Jobs &amp; Call Sheets</string>
+    <string name="jobs_tab_casting">Casting Callboard</string>
+    <string name="jobs_tab_callsheets">Digital Call Sheets</string>
+    <string name="jobs_apply_button">1-Tap Apply</string>
+    <string name="jobs_applied_button">Applied ✔</string>
+    <string name="jobs_open_maps">Open in Google Maps</string>
+    <string name="jobs_maps_error">No maps app found to open this location.</string>
+
+    <!-- Profile -->
+    <string name="profile_public">Public Profile</string>
+    <string name="profile_private">Private Profile</string>
+    <string name="profile_export_cv">Export Cinema CV (PDF)</string>
+    <string name="profile_tab_portfolio">Portfolio</string>
+    <string name="profile_tab_credits">Verified Credits</string>
+    <string name="profile_portfolio_empty">No portfolio items yet. Complete an assignment in Learn to auto-save your work here.</string>
+    <string name="profile_verified_badge">Verified Credit ✔</string>
+    <string name="profile_accept">Accept</string>
+    <string name="profile_reject">Reject</string>
+    <string name="profile_bio_default">Independent filmmaker passionate about visual storytelling and craft.</string>
+
+    <!-- Chat -->
+    <string name="chat_title">Messages</string>
+    <string name="chat_subtitle">Crew conversations &amp; hire inquiries</string>
+    <string name="chat_input_hint">Write a message…</string>
+    <string name="chat_send_hire">Send Hire Inquiry</string>
+    <string name="chat_back_list_desc">Back to conversations</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_title">Admin Dashboard</string>
+    <string name="admin_subtitle">Platform Analytics &amp; Content Moderation</string>
+    <string name="admin_stat_users">Users</string>
+    <string name="admin_stat_portfolios">Portfolios</string>
+    <string name="admin_stat_calls">Casting Calls</string>
+    <string name="admin_section_moderation">Moderation Queue</string>
+    <string name="admin_logout">Logout</string>
+    <string name="admin_unauthorized">Admin access required.</string>
+</resources>

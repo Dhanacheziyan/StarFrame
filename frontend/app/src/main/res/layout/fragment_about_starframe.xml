@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sf_surface_bg"
+    android:orientation="vertical"
+    tools:context=".AboutStarFrameFragment">
+
+    <!-- Curved Bottom Royal Blue Header matching Figma Design -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_rounded_blue_header"
+        android:elevation="6dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="16dp"
+        android:paddingBottom="26dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="14dp">
+
+            <ImageButton
+                android:id="@+id/btnAboutBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/cineai_back_desc"
+                android:padding="8dp"
+                android:src="@drawable/ic_arrow_back" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="40dp"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-bold"
+                android:gravity="center"
+                android:text="About StarFrame"
+                android:textColor="@color/sf_white"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="86dp"
+            android:layout_height="86dp"
+            android:layout_marginTop="12dp"
+            android:contentDescription="@string/splash_logo_desc"
+            android:scaleType="fitCenter"
+            android:src="@drawable/starframe_logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="sans-serif-bold"
+            android:text="StarFrame"
+            android:textColor="@color/sf_white"
+            android:textSize="22sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Version 1.0.0  ·  Start a Cinema Journey"
+            android:textColor="#E2E8F0"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="18dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="40dp">
+
+            <!-- Mission Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_white_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_chip_blush_active"
+                    android:fontFamily="sans-serif-bold"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:text="OUR MISSION"
+                    android:textColor="#DC2626"
+                    android:textSize="10.5sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="sans-serif"
+                    android:lineSpacingExtra="4dp"
+                    android:text="StarFrame is a unified cinema ecosystem built to empower aspiring and professional filmmakers — connecting Directors, Producers, DOPs, Editors, and Actors to learn, create, edit, collaborate, and discover real opportunities."
+                    android:textColor="@color/sf_text_secondary"
+                    android:textSize="13.5sp" />
+
+            </LinearLayout>
+
+            <!-- What's Inside Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_white_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="What's Inside"
+                    android:textColor="@color/sf_text_primary"
+                    android:textSize="15.5sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:lineSpacingExtra="6dp"
+                    android:text="• Find Professionals &amp; Book Appointments\n• Live Auditions &amp; Broadcast Alerts\n• CineAI Smart Film Assistant\n• Direction &amp; Cinematography Practice\n• Free StarFrame Studio Video Editor\n• My Talents Portfolio &amp; PDF Cinema CV"
+                    android:textColor="@color/sf_text_secondary"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+            <!-- Legal & Support Card (Play Store Ready) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_white_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:paddingVertical="4dp">
+
+                <TextView
+                    android:id="@+id/rowPrivacyPolicy"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="18dp"
+                    android:text="Privacy Policy  ▾"
+                    android:textColor="@color/sf_text_primary"
+                    android:textSize="14.5sp" />
+
+                <TextView
+                    android:id="@+id/tvPrivacyPolicyBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/sf_surface_bg"
+                    android:fontFamily="sans-serif"
+                    android:lineSpacingExtra="4dp"
+                    android:paddingHorizontal="18dp"
+                    android:paddingVertical="12dp"
+                    android:text="1. Data We Collect: Name, email, optional mobile number, bio, city, and original media you choose to upload.\n\n2. How We Use It: Strictly to power StarFrame features including portfolio showcase, live auditions, crew appointments, CineAI assistance, and notifications.\n\n3. Privacy Controls: Switch your account to Private anytime in Settings → Account Profile so only approved followers can view your works.\n\n4. Security: Passwords are encrypted and API credentials remain strictly on secure servers.\n\n5. Your Rights: You can update or delete your profile data anytime by contacting supportstarframe@gmail.com."
+                    android:textColor="@color/sf_text_secondary"
+                    android:textSize="12.5sp"
+                    android:visibility="gone" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginHorizontal="18dp"
+                    android:background="@color/sf_divider_soft" />
+
+                <TextView
+                    android:id="@+id/rowTermsOfService"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="18dp"
+                    android:text="Terms &amp; Conditions  ▾"
+                    android:textColor="@color/sf_text_primary"
+                    android:textSize="14.5sp" />
+
+                <TextView
+                    android:id="@+id/tvTermsBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/sf_surface_bg"
+                    android:fontFamily="sans-serif"
+                    android:lineSpacingExtra="4dp"
+                    android:paddingHorizontal="18dp"
+                    android:paddingVertical="12dp"
+                    android:text="1. Original Content Only: Upload only videos, photos, audio, and scripts that you own or have permission to share.\n\n2. Genuine Auditions &amp; Bookings: Casting calls, auditions, and crew appointments must be authentic and respectful.\n\n3. Prohibited Conduct: Harassment, spam, misleading casting notices, or copyrighted third-party uploads may result in removal or account suspension.\n\n4. Account Responsibility: Keep your login credentials secure.\n\n5. Updates: Continued use of StarFrame means you accept any future updates to these terms."
+                    android:textColor="@color/sf_text_secondary"
+                    android:textSize="12.5sp"
+                    android:visibility="gone" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginHorizontal="18dp"
+                    android:background="@color/sf_divider_soft" />
+
+                <TextView
+                    android:id="@+id/rowContactSupport"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="18dp"
+                    android:text="Contact Support"
+                    android:textColor="@color/sf_text_blue"
+                    android:textSize="14.5sp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:text="© 2026 StarFrame. All rights reserved."
+                android:textColor="@color/sf_text_subtle"
+                android:textSize="11.5sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

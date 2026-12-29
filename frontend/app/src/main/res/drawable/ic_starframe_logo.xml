@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder StarFrame gold-and-crimson emblem logo (swap with Figma export when ready) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Outer subtle crimson halo ring -->
+    <path
+        android:pathData="M80,10 A70,70 0 1,1 79.99,10 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#66DC2626"
+        android:fillColor="#14192B" />
+
+    <!-- Cinema frame square rotated slightly as an inner badge border -->
+    <path
+        android:pathData="M42,32 L118,32 Q128,32 128,42 L128,118 Q128,128 118,128 L42,128 Q32,128 32,118 L32,42 Q32,32 42,32 Z"
+        android:strokeWidth="3.5"
+        android:fillColor="#0F1424">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="32"
+                android:startY="32"
+                android:endX="128"
+                android:endY="128"
+                android:type="linear">
+                <item android:color="#FCD34D" android:offset="0" />
+                <item android:color="#F59E0B" android:offset="0.55" />
+                <item android:color="#DC2626" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Film frame corner ticks (gold) -->
+    <path
+        android:pathData="M24,52 L24,24 L52,24"
+        android:strokeWidth="3"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M108,24 L136,24 L136,52"
+        android:strokeWidth="3"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M24,108 L24,136 L52,136"
+        android:strokeWidth="3"
+        android:strokeColor="#DC2626"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M108,136 L136,136 L136,108"
+        android:strokeWidth="3"
+        android:strokeColor="#DC2626"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Crimson cinema accent diamond behind the star -->
+    <path
+        android:pathData="M80,44 L116,80 L80,116 L44,80 Z"
+        android:fillColor="#991B1B"
+        android:fillAlpha="0.42"
+        android:strokeWidth="1.5"
+        android:strokeColor="#DC2626" />
+
+    <!-- Gold 4-point cinema star emblem -->
+    <path
+        android:pathData="M80,42 L89.5,70.5 L118,80 L89.5,89.5 L80,118 L70.5,89.5 L42,80 L70.5,70.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="42"
+                android:startY="42"
+                android:endX="118"
+                android:endY="118"
+                android:type="linear">
+                <item android:color="#FEF08A" android:offset="0" />
+                <item android:color="#F59E0B" android:offset="0.6" />
+                <item android:color="#B45309" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center crimson core sparkle -->
+    <path
+        android:pathData="M80,71 A9,9 0 1,1 79.99,71 Z"
+        android:fillColor="#DC2626" />
+    <path
+        android:pathData="M80,75.5 A4.5,4.5 0 1,1 79.99,75.5 Z"
+        android:fillColor="#FCD34D" />
+
+</vector>

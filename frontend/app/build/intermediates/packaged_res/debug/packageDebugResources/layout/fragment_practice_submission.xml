@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sf_surface_bg"
+    tools:context=".PracticeSubmissionFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+    <!-- Sticky Fixed Royal Blue Header matching LearnFragment -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/sf_header_blue"
+        android:elevation="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="14dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp">
+
+        <ImageButton
+            android:id="@+id/btnPracticeBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/practice_back_desc"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrow_back" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvPracticeTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:textColor="@color/sf_white"
+                android:textSize="19sp"
+                tools:text="Direction Assignment" />
+
+            <TextView
+                android:id="@+id/tvPracticeSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="sans-serif"
+                android:textColor="#E2E8F0"
+                android:textSize="12sp"
+                tools:text="Interactive Shot-List Builder" />
+
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnPracticeHistory"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_circle_profile_btn"
+            android:contentDescription="Weekly Practice History"
+            android:padding="9dp"
+            android:src="@drawable/ic_history" />
+
+    </LinearLayout>
+
+    <!-- White Content Scrolls Smoothly Under the Fixed Blue Header -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="18dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="108dp">
+
+            <!-- DIRECTION: 5-Line Script + Interactive Shot-List Builder -->
+            <LinearLayout
+                android:id="@+id/layoutDirectionBuilder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_white_card"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_chip_blush_active"
+                            android:fontFamily="sans-serif-bold"
+                            android:letterSpacing="0.06"
+                            android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp"
+                            android:text="@string/practice_script_label"
+                            android:textColor="#DC2626"
+                            android:textSize="10.5sp" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:id="@+id/btnGenerateNewScript"
+                            android:layout_width="wrap_content"
+                            android:layout_height="30dp"
+                            android:background="@drawable/bg_button_royal_blue"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:fontFamily="sans-serif-bold"
+                            android:gravity="center"
+                            android:paddingHorizontal="12dp"
+                            android:text="New Script ↻"
+                            android:textColor="@color/sf_white"
+                            android:textSize="11sp" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvSampleScriptBody"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@color/sf_surface_card_alt"
+                        android:fontFamily="monospace"
+                        android:lineSpacingExtra="4dp"
+                        android:padding="12dp"
+                        android:text="@string/practice_script_body"
+                        android:textColor="@color/sf_text_primary"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+                <!-- Quick Example Guide Card (helps beginners start confidently) -->
+                <LinearLayout
+                    android:id="@+id/cardDirectionExample"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_white_card"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_chip_blush_active"
+                        android:fontFamily="sans-serif-bold"
+                        android:letterSpacing="0.06"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="3dp"
+                        android:text="EXAMPLE · HOW TO DO IT"
+                        android:textColor="#DC2626"
+                        android:textSize="10sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="monospace"
+                        android:lineSpacingExtra="4dp"
+                        android:text="Shot 1 | WS | Eye-level | Static\n(Establish location &amp; mood)\nShot 2 | MS | Low Angle | Dolly In\n(Build tension as character enters)\nShot 3 | CU | Eye-level | Static\n(Capture reaction beat)"
+                        android:textColor="@color/sf_text_secondary"
+                        android:textSize="11.5sp" />
+
+                </LinearLayout>
+
+                <!-- Shot Builder Inputs -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_white_card"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-bold"
+                        android:text="Add Shot"
+                        android:textColor="@color/sf_text_primary"
+                        android:textSize="14sp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/etShotNum"
+                            android:layout_width="0dp"
+                            android:layout_height="46dp"
+                            android:layout_weight="0.7"
+                            android:background="@drawable/bg_chip_white_inactive"
+                            android:hint="@string/practice_shot_num_hint"
+                            android:importantForAutofill="no"
+                            android:inputType="number"
+                            android:paddingHorizontal="12dp"
+                            android:textColor="@color/sf_text_primary"
+                            android:textColorHint="@color/sf_text_subtle"
+                            android:textSize="13sp" />
+
+                        <EditText
+                            android:id="@+id/etShotType"
+                            android:layout_width="0dp"
+                            android:layout_height="46dp"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/bg_chip_white_inactive"
+                            android:hint="@string/practice_shot_type_hint"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:paddingHorizontal="12dp"
+                            android:textColor="@color/sf_text_primary"
+                            android:textColorHint="@color/sf_text_subtle"
+                            android:textSize="13sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/etShotAngle"
+                            android:layout_width="0dp"
+                            android:layout_height="46dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_chip_white_inactive"
+                            android:hint="@string/practice_shot_angle_hint"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:paddingHorizontal="12dp"
+                            android:textColor="@color/sf_text_primary"
+                            android:textColorHint="@color/sf_text_subtle"
+                            android:textSize="13sp" />
+
+                        <EditText
+                            android:id="@+id/etShotMovement"
+                            android:layout_width="0dp"
+                            android:layout_height="46dp"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_chip_white_inactive"
+                            android:hint="@string/practice_shot_move_hint"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:paddingHorizontal="12dp"
+                            android:textColor="@color/sf_text_primary"
+                            android:textColorHint="@color/sf_text_subtle"
+                            android:textSize="13sp" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btnAddShot"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:layout_gravity="end"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/bg_crimson_pill"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="sans-serif-bold"
+                        android:gravity="center"
+                        android:paddingHorizontal="18dp"
+                        android:text="@string/practice_add_shot"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12.5sp" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvShotListPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_white_card"
+                    android:elevation="2dp"
+                    android:fontFamily="monospace"
+                    android:lineSpacingExtra="4dp"
+                    android:padding="14dp"
+                    android:textColor="@color/sf_text_primary"
+                    android:textSize="12sp"
+                    android:visibility="gone"
+                    tools:text="Shot 1 | WS | Low | Dolly In"
+                    tools:visibility="visible" />
+
+            </LinearLayout>
+
+            <!-- CINEMATOGRAPHY: Multi-Shot Clips (10-15s) + Gear/Lighting Setup -->
+            <LinearLayout
+                android:id="@+id/layoutVideoUpload"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Quick Example Guide Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_white_card"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_chip_blush_active"
+                        android:fontFamily="sans-serif-bold"
+                        android:letterSpacing="0.06"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="3dp"
+                        android:text="EXAMPLE · WHAT TO ENTER"
+                        android:textColor="#DC2626"
+                        android:textSize="10sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="monospace"
+                        android:lineSpacingExtra="4dp"
+                        android:text="Camera/Lens: Sony FX3 · 35mm T1.5\nLighting: 45° soft key (3200K) + teal rim\nSettings: f/2.0 · ISO 800 · 1/50s\nMood: Moody night corridor chase"
+                        android:textColor="@color/sf_text_secondary"
+                        android:textSize="11.5sp" />
+
+                </LinearLayout>
+
+                <!-- Upload Clips & Setup Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_white_card"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/btnPickVideo"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_chip_blush_active"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="sans-serif-bold"
+                        android:gravity="center"
+                        android:text="+ Add 10–15s Shot Clip"
+                        android:textColor="#DC2626"
+                        android:textSize="13.5sp" />
+
+                    <TextView
+                        android:id="@+id/tvSelectedVideoStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:fontFamily="sans-serif"
+                        android:gravity="center"
+                        android:text="No clips added yet (add 1 or more shots)"
+                        android:textColor="@color/sf_text_muted"
+                        android:textSize="12sp" />
+
+                    <EditText
+                        android:id="@+id/etGearTags"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/bg_chip_white_inactive"
+                        android:gravity="top|start"
+                        android:hint="Camera, lens, lighting, ISO/shutter &amp; mood used…"
+                        android:importantForAutofill="no"
+                        android:inputType="textMultiLine|textCapSentences"
+                        android:minHeight="84dp"
+                        android:padding="14dp"
+                        android:textColor="@color/sf_text_primary"
+                        android:textColorHint="@color/sf_text_subtle"
+                        android:textSize="13.5sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Submit Button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSubmitAssignment"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_button_royal_blue"
+                android:fontFamily="sans-serif-medium"
+                android:stateListAnimator="@null"
+                android:text="@string/practice_submit_cineai"
+                android:textAllCaps="false"
+                android:textColor="@color/sf_white"
+                android:textSize="15.5sp" />
+
+            <!-- CineAI Instant Feedback & Score Card -->
+            <LinearLayout
+                android:id="@+id/cardCineAiFeedback"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_white_card"
+                android:elevation="3dp"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <TextView
+                    android:id="@+id/tvFeedbackScore"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-bold"
+                    android:textColor="@color/sf_text_blue"
+                    android:textSize="16sp"
+                    tools:text="Score: 92 / 100" />
+
+                <TextView
+                    android:id="@+id/tvFeedbackBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="@color/sf_text_secondary"
+                    android:textSize="13.5sp"
+                    tools:text="Strong visual pacing and clear lens progression." />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="@string/practice_saved_portfolio"
+                    android:textColor="#16A34A"
+                    android:textSize="12.5sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    </LinearLayout>
+
+    <!-- Dim Backdrop for Side History Drawer -->
+    <View
+        android:id="@+id/viewHistoryBackdrop"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66070B18"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <!-- Right-Side Half-Screen Themed History Panel -->
+    <LinearLayout
+        android:id="@+id/panelSideHistory"
+        android:layout_width="300dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="end"
+        android:background="@color/sf_surface_bg"
+        android:clickable="true"
+        android:elevation="14dp"
+        android:focusable="true"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/sf_header_blue"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="18dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="Practice History"
+                    android:textColor="@color/sf_white"
+                    android:textSize="17sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif"
+                    android:text="Auto-clears after 7 days"
+                    android:textColor="#E2E8F0"
+                    android:textSize="11sp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnCloseSideHistory"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_circle_profile_btn"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="×"
+                android:textColor="@color/sf_white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:id="@+id/containerSideHistoryItems"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp" />
+
+        </ScrollView>
+
+    </LinearLayout>
+
+</FrameLayout>

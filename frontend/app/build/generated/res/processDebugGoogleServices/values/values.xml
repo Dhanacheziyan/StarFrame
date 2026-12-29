@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">218942496385-k2q9u7l086v59ii61a1gp31flhrsutcl.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">218942496385</string>
+    <string name="google_api_key" translatable="false">AIzaSyCYvkrsBCnbmBkZUBBYXi2W0o6j2TmcqJk</string>
+    <string name="google_app_id" translatable="false">1:218942496385:android:bcf6ad2ff63eeb94de7780</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCYvkrsBCnbmBkZUBBYXi2W0o6j2TmcqJk</string>
+    <string name="google_storage_bucket" translatable="false">starframe-481e8.firebasestorage.app</string>
+    <string name="project_id" translatable="false">starframe-481e8</string>
+</resources>

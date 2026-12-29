@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder Slide 2: Cinema Camera & Lighting Rig (swap with real photo anytime) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+
+    <!-- Dark indigo-cyan cosmic backdrop -->
+    <path android:pathData="M0,0 L320,0 L320,240 L0,240 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="240"
+                android:type="linear">
+                <item android:color="#0C172B" android:offset="0" />
+                <item android:color="#11152A" android:offset="0.55" />
+                <item android:color="#1D1230" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft cyan spotlight cone -->
+    <path android:pathData="M240,28 L120,220 L300,220 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="240"
+                android:startY="28"
+                android:endX="210"
+                android:endY="220"
+                android:type="linear">
+                <item android:color="#4038BDF8" android:offset="0" />
+                <item android:color="#0038BDF8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gold halo behind camera -->
+    <path android:pathData="M160,126 m-88,0 a88,88 0 1,0 176,0 a88,88 0 1,0 -176,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="126"
+                android:gradientRadius="88"
+                android:type="radial">
+                <item android:color="#40F59E0B" android:offset="0" />
+                <item android:color="#0011152A" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Tripod legs -->
+    <path
+        android:pathData="M150,158 L112,220 M162,158 L160,220 M174,158 L210,220"
+        android:strokeWidth="4"
+        android:strokeColor="#334155"
+        android:strokeLineCap="round" />
+
+    <!-- Cinema camera body -->
+    <path
+        android:pathData="M108,104 L196,104 Q204,104 204,112 L204,154 Q204,162 196,162 L108,162 Q100,162 100,154 L100,112 Q100,104 108,104 Z"
+        android:fillColor="#161B30"
+        android:strokeWidth="2.5"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Camera top handle -->
+    <path
+        android:pathData="M126,104 L126,88 L184,88 L184,104"
+        android:strokeWidth="4"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Film reels on top -->
+    <path
+        android:pathData="M132,74 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0"
+        android:fillColor="#1E243B"
+        android:strokeWidth="2"
+        android:strokeColor="#FCD34D" />
+    <path
+        android:pathData="M174,74 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"
+        android:fillColor="#1E243B"
+        android:strokeWidth="2"
+        android:strokeColor="#EC4899" />
+
+    <!-- Camera matte box / lens barrel -->
+    <path
+        android:pathData="M204,118 L244,106 L244,160 L204,148 Z"
+        android:fillColor="#0F1424"
+        android:strokeWidth="2"
+        android:strokeColor="#F59E0B" />
+
+    <!-- Glowing lens flare circle -->
+    <path
+        android:pathData="M244,133 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"
+        android:fillColor="#38BDF8"
+        android:fillAlpha="0.6" />
+    <path
+        android:pathData="M244,133 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Small REC indicator dot -->
+    <path
+        android:pathData="M118,120 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"
+        android:fillColor="#EF4444" />
+
+</vector>

@@ -1,0 +1,716 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sf_surface_bg"
+    tools:context=".StarFrameEditorFragment">
+
+    <!-- Royal Blue Studio Top Bar matching StarFrame Theme -->
+    <LinearLayout
+        android:id="@+id/layoutEditorTopBar"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:background="@color/sf_header_blue"
+        android:elevation="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btnEditorBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cineai_back_desc"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrow_back" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:text="StarFrame Studio"
+                android:textColor="@color/sf_white"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:text="Free Pro Editor · No Watermark"
+                android:textColor="#E2E8F0"
+                android:textSize="10.5sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnEditorExport"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_crimson_pill"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="sans-serif-bold"
+            android:gravity="center"
+            android:paddingHorizontal="14dp"
+            android:text="Export ↓"
+            android:textColor="@color/sf_white"
+            android:textSize="12.5sp" />
+
+    </LinearLayout>
+
+    <!-- Live Preview Stage -->
+    <FrameLayout
+        android:id="@+id/framePreviewStage"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="12dp"
+        android:background="#05070E"
+        app:layout_constraintBottom_toTopOf="@id/scrollEditorControls"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutEditorTopBar">
+
+        <androidx.media3.ui.PlayerView
+            android:id="@+id/editorPlayerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            app:use_controller="true" />
+
+        <ImageView
+            android:id="@+id/ivEditorImagePreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Image preview"
+            android:scaleType="fitCenter"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvEditorEmptyHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:text="Tap + Video or + Image below\nto start editing for free"
+            android:textColor="#94A3B8"
+            android:textSize="14sp" />
+
+        <View
+            android:id="@+id/viewFilterOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clickable="false"
+            android:focusable="false" />
+
+        <TextView
+            android:id="@+id/tvLiveTextOverlay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="48dp"
+            android:background="#88000000"
+            android:fontFamily="sans-serif-bold"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="5dp"
+            android:textColor="@color/sf_white"
+            android:textSize="15sp"
+            android:visibility="gone"
+            tools:text="STARFRAME CUT"
+            tools:visibility="visible" />
+
+    </FrameLayout>
+
+    <!-- White Elevated Multi-Track Timeline + Tabbed Tool Deck -->
+    <ScrollView
+        android:id="@+id/scrollEditorControls"
+        android:layout_width="0dp"
+        android:layout_height="336dp"
+        android:background="@color/sf_surface_card"
+        android:elevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <!-- Add Media Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnAddVideo"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip_blush_active"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="+ Video"
+                    android:textColor="#DC2626"
+                    android:textSize="11.5sp" />
+
+                <TextView
+                    android:id="@+id/btnAddImage"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip_white_inactive"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="+ Image"
+                    android:textColor="@color/sf_text_primary"
+                    android:textSize="11.5sp" />
+
+                <TextView
+                    android:id="@+id/btnAddAudio"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip_white_inactive"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="+ Audio"
+                    android:textColor="@color/sf_text_primary"
+                    android:textSize="11.5sp" />
+
+                <TextView
+                    android:id="@+id/btnAddText"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_crimson_pill"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="+ Text"
+                    android:textColor="@color/sf_white"
+                    android:textSize="11.5sp" />
+
+            </LinearLayout>
+
+            <!-- Multi-Track Timeline -->
+            <LinearLayout
+                android:id="@+id/containerTimelineTracks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical" />
+
+            <!-- Tool Tabs: Edit | Effects | AI Tools | Templates -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tabToolEdit"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_button_royal_blue"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="Edit"
+                    android:textColor="@color/sf_white"
+                    android:textSize="11.5sp" />
+
+                <TextView
+                    android:id="@+id/tabToolEffects"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_dark_input"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="Effects"
+                    android:textColor="@color/sf_white"
+                    android:textSize="11.5sp" />
+
+                <TextView
+                    android:id="@+id/tabToolAi"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_dark_input"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="AI Tools"
+                    android:textColor="@color/sf_white"
+                    android:textSize="11.5sp" />
+
+                <TextView
+                    android:id="@+id/tabToolTemplates"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1.15"
+                    android:background="@drawable/bg_dark_input"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"
+                    android:text="Templates"
+                    android:textColor="@color/sf_white"
+                    android:textSize="11.5sp" />
+
+            </LinearLayout>
+
+            <!-- PANEL 1: EDIT (Speed, Curves, Trim, Mute) -->
+            <LinearLayout
+                android:id="@+id/panelEdit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SPEED"
+                    android:textColor="#94A3B8"
+                    android:textSize="10.5sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/speedHalf"
+                        android:layout_width="0dp"
+                        android:layout_height="32dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:gravity="center"
+                        android:text="0.5×"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/speedOne"
+                        android:layout_width="0dp"
+                        android:layout_height="32dp"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_button_royal_blue"
+                        android:gravity="center"
+                        android:text="1×"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/speedOneHalf"
+                        android:layout_width="0dp"
+                        android:layout_height="32dp"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:gravity="center"
+                        android:text="1.5×"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/speedTwo"
+                        android:layout_width="0dp"
+                        android:layout_height="32dp"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:gravity="center"
+                        android:text="2×"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvTrimLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="TRIM END: 100%"
+                    android:textColor="#94A3B8"
+                    android:textSize="10.5sp" />
+
+                <SeekBar
+                    android:id="@+id/seekTrimEnd"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:max="100"
+                    android:progress="100" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btnSpeedCurve"
+                        android:layout_width="0dp"
+                        android:layout_height="36dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="Curve: Linear"
+                        android:textColor="#FCD34D"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/btnToggleMute"
+                        android:layout_width="0dp"
+                        android:layout_height="36dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="Audio: ON"
+                        android:textColor="#38BDF8"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- PANEL 2: EFFECTS (Filters, Keyframes, Transitions, Chroma Key) -->
+            <LinearLayout
+                android:id="@+id/panelEffects"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="COLOR FILTERS"
+                    android:textColor="#94A3B8"
+                    android:textSize="10.5sp" />
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:scrollbars="none">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/filterOriginal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:background="@drawable/bg_button_royal_blue"
+                            android:gravity="center"
+                            android:paddingHorizontal="12dp"
+                            android:text="Original"
+                            android:textColor="@color/sf_white"
+                            android:textSize="11.5sp" />
+
+                        <TextView
+                            android:id="@+id/filterTealOrange"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:layout_marginStart="6dp"
+                            android:background="@drawable/bg_dark_input"
+                            android:gravity="center"
+                            android:paddingHorizontal="12dp"
+                            android:text="Teal &amp; Orange"
+                            android:textColor="@color/sf_white"
+                            android:textSize="11.5sp" />
+
+                        <TextView
+                            android:id="@+id/filterWarm"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:layout_marginStart="6dp"
+                            android:background="@drawable/bg_dark_input"
+                            android:gravity="center"
+                            android:paddingHorizontal="12dp"
+                            android:text="Warm Cinema"
+                            android:textColor="@color/sf_white"
+                            android:textSize="11.5sp" />
+
+                        <TextView
+                            android:id="@+id/filterNoir"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:layout_marginStart="6dp"
+                            android:background="@drawable/bg_dark_input"
+                            android:gravity="center"
+                            android:paddingHorizontal="12dp"
+                            android:text="Noir Blue"
+                            android:textColor="@color/sf_white"
+                            android:textSize="11.5sp" />
+
+                    </LinearLayout>
+
+                </HorizontalScrollView>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btnKeyframeZoom"
+                        android:layout_width="0dp"
+                        android:layout_height="36dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="Keyframe Zoom"
+                        android:textColor="@color/sf_white"
+                        android:textSize="11.5sp" />
+
+                    <TextView
+                        android:id="@+id/btnTransitionFade"
+                        android:layout_width="0dp"
+                        android:layout_height="36dp"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="Fade Transition"
+                        android:textColor="@color/sf_white"
+                        android:textSize="11.5sp" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnChromaKey"
+                    android:layout_width="match_parent"
+                    android:layout_height="36dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_dark_input"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:text="Chroma Key (Green Screen): OFF"
+                    android:textColor="#22C55E"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <!-- PANEL 3: AI TOOLS (Auto Captions, Auto BG Removal, TTS, Beat Sync) -->
+            <LinearLayout
+                android:id="@+id/panelAiTools"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btnAiTextToSpeech"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_button_royal_blue"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="sans-serif-bold"
+                        android:gravity="center"
+                        android:text="Text-to-Speech"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/btnAiAutoCaptions"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_preference_chip"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="sans-serif-bold"
+                        android:gravity="center"
+                        android:text="Auto Captions"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btnAiBgRemoval"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_preference_chip"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="sans-serif-bold"
+                        android:gravity="center"
+                        android:text="Auto BG Removal"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/btnAiBeatSync"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_crimson_pill"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="sans-serif-bold"
+                        android:gravity="center"
+                        android:text="Beat Sync"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- PANEL 4: PRE-MADE TEMPLATES -->
+            <LinearLayout
+                android:id="@+id/panelTemplates"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tplTrailer"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="Trailer Cut"
+                        android:textColor="#FCD34D"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tplBeatDrop"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="Reel Beat Drop"
+                        android:textColor="#38BDF8"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tplDialogue"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="Dialogue Scene"
+                        android:textColor="@color/sf_white"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tplTitleIntro"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_dark_input"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="Title Intro"
+                        android:textColor="#EC4899"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Outer soft glowing purple radial aura -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="46dp"
+                android:startColor="#997C3AED"
+                android:centerColor="#407C3AED"
+                android:endColor="#007C3AED"
+                android:type="radial" />
+            <size
+                android:width="92dp"
+                android:height="92dp" />
+        </shape>
+    </item>
+
+    <!-- Inner solid purple badge circle -->
+    <item
+        android:bottom="16dp"
+        android:left="16dp"
+        android:right="16dp"
+        android:top="16dp">
+        <shape android:shape="oval">
+            <solid android:color="#7C3AED" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#C4B5FD" />
+        </shape>
+    </item>
+
+</layer-list>

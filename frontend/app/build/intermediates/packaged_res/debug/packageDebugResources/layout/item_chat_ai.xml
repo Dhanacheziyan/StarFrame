@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:gravity="start"
+    android:orientation="vertical"
+    android:paddingEnd="36dp">
+
+    <!-- Clean AI reply bubble: answer text only, no repetitive header label -->
+    <TextView
+        android:id="@+id/tvAiMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_white_card"
+        android:elevation="1dp"
+        android:fontFamily="sans-serif"
+        android:lineSpacingExtra="4dp"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="11dp"
+        android:textColor="@color/sf_text_primary"
+        android:textSize="14sp"
+        tools:text="Start with a 24mm wide establishing shot and motivated tungsten key light." />
+
+</LinearLayout>
