@@ -119,10 +119,12 @@ def main():
         opts.add_argument("--headless=new")
         opts.add_argument("--no-sandbox")
         opts.add_argument("--disable-dev-shm-usage")
-        chrome_bin = os.environ.get("CHROME_BINARY")
+        opts.add_argument("--disable-gpu")
+        opts.add_argument("--window-size=1440,900")
+        chrome_bin = os.environ.get("CHROME_BINARY", "").strip()
         if chrome_bin and Path(chrome_bin).exists():
             opts.binary_location = chrome_bin
-        driver_path = os.environ.get("CHROMEDRIVER_PATH")
+        driver_path = os.environ.get("CHROMEDRIVER_PATH", "").strip()
         service = Service(driver_path) if (driver_path and Path(driver_path).exists()) else None
         driver = webdriver.Chrome(service=service, options=opts) if service else webdriver.Chrome(options=opts)
 
